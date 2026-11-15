@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Semana 4 · Escenas de video</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Escenas 9:16 (1080x1920). Zona segura TikTok/Reels: texto entre y 200-1450 y x 80-940. Mismo sistema que semana-02/03/videos.html. */
+  :root { --text: #3C2412; --text-2: #6B4A32; --accent: #7A3E1D; --surface: #FFF3DE; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #222; font-family: 'Manrope', monospace; }
+  .esc { width: 1080px; height: 1920px; position: relative; overflow: hidden; color: var(--text); margin-bottom: 24px;
+         background: linear-gradient(180deg, #FF9457 0%, #FFB768 42%, #FFD98A 78%, #FFE9B0 100%);
+         padding: 230px 96px 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .esc::before, .esc::after { content: ''; position: absolute; border-radius: 50%; border: 6px solid rgb(122 62 29 / .14); }
+  .esc::before { width: 620px; height: 620px; top: -260px; right: -240px; }
+  .esc::after { width: 620px; height: 620px; bottom: -300px; left: -300px; border-color: rgb(122 62 29 / .08); }
+  .num { font-size: 26px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent);
+         background: var(--surface); border-radius: 999px; padding: 12px 26px; position: relative; }
+  h1 { font-family: 'Unbounded', monospace; font-weight: 800; font-size: 92px; line-height: 1.05; letter-spacing: -0.02em; margin-top: 32px; position: relative; }
+  h1 em { font-style: normal; color: var(--accent); }
+  .niki { position: relative; margin-top: 60px; width: 760px; filter: drop-shadow(0 20px 30px rgb(60 36 18 / .28)); }
+  .zoom { position: relative; margin-top: 56px; width: 840px; height: 1000px; border-radius: 56px; overflow: hidden;
+          box-shadow: 0 40px 80px -30px rgb(60 36 18 / .55); border: 6px solid rgb(255 243 222 / .8); }
+  .zoom img { position: absolute; }
+  .cta { position: relative; margin-top: 40px; background: var(--accent); color: var(--surface); border-radius: 36px; padding: 34px 56px; font-size: 50px; font-weight: 700; }
+  .url { position: relative; margin-top: 28px; font-family: 'Unbounded', monospace; font-size: 66px; font-weight: 800; color: var(--accent);
+         background: var(--surface); border-radius: 32px; padding: 20px 40px; }
+  .big { position: relative; font-family: 'Unbounded', monospace; font-weight: 800; font-size: 300px; line-height: .9; color: var(--accent); margin-top: 20px; }
+  .card { position: relative; width: 888px; background: var(--surface); border-radius: 48px; padding: 44px 52px; text-align: left;
+          box-shadow: 0 30px 60px -30px rgb(60 36 18 / .45); margin-top: 48px; }
+  .card + .card { margin-top: 28px; }
+  .card .eti { font-size: 28px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .card p { font-size: 50px; font-weight: 600; line-height: 1.3; margin-top: 14px; }
+  .mini { position: absolute; right: 70px; top: 130px; width: 260px; filter: drop-shadow(0 16px 24px rgb(60 36 18 / .28)); }
+  .flecha { position: absolute; left: 0; right: 0; top: 1660px; display: flex; flex-direction: column; align-items: center; gap: 12px; font-size: 42px; font-weight: 700; color: var(--accent); }
+</style>
+</head>
+<body>
+
+<!-- ═════════ VIDEO 1 · Viernes 30 · Qué ponerte para un viaje ═════════ -->
+
+<section class="esc" id="viaje-1">
+  <span class="num">Vacaciones</span>
+  <h1>Qué ponerte para un <em>viaje</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-pensando.png" alt="" style="width:680px; margin-top:80px">
+</section>
+
+<section class="esc" id="viaje-2">
+  <img class="mini" src="../semana-01/niki/niki-pensando.png" alt="">
+  <span class="num">El error</span>
+  <h1>Llevar <em>de todo</em></h1>
+  <div class="card"><div class="eti">Por qué</div><p>Maleta llena, pero cuando llegas no sabes qué combinar.</p></div>
+</section>
+
+<section class="esc" id="viaje-3">
+  <img class="mini" src="../semana-01/niki/niki-ok.png" alt="">
+  <span class="num">El ajuste</span>
+  <h1>3 outfits <em>base</em></h1>
+  <div class="card"><div class="eti">Truco</div><p>Uno de día, uno de noche, uno comodín — que combinen entre sí.</p></div>
+</section>
+
+<section class="esc" id="viaje-4">
+  <div class="big">+1</div>
+  <h1>Un <em>color</em> que una todo</h1>
+  <div class="card"><div class="eti">Truco</div><p>Elige un color base y arma el resto alrededor — nada desentona.</p></div>
+</section>
+
+<section class="esc" id="viaje-5">
+  <img class="mini" src="../semana-01/niki/niki-feliz.png" alt="">
+  <span class="num">Lo que más se nota</span>
+  <h1>Que se vea <em>relajado</em></h1>
+  <div class="card"><div class="eti">La clave</div><p>En las fotos de viaje se nota más tu actitud que la ropa.</p></div>
+</section>
+
+<section class="esc" id="viaje-6">
+  <span class="num">Antes de armar la maleta</span>
+  <h1 style="font-size:84px">¿Y si lo <em>confirmas</em>?</h1>
+  <div class="zoom"><img src="../semana-01/capturas/resultado-ejes.jpg" alt="" style="width:828px; left:0; top:0"></div>
+</section>
+
+<section class="esc" id="viaje-7">
+  <h1>Pregúntale a <em>Niki</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-ok.png" alt="" style="width:600px; margin-top:40px">
+  <div class="cta">Pruébalo 3 días gratis</div>
+  <p class="url">holaniki.com</p>
+</section>
+
+<section class="esc" id="historia-viaje">
+  <span class="num">Video nuevo</span>
+  <h1>Qué ponerte para un <em>viaje</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-saludando.png" alt="" style="width:520px">
+  <div class="flecha">Pruébalo 3 días gratis
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#7A3E1D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate(180deg)"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </div>
+</section>
+
+<!-- ═════════ VIDEO 2 · Domingo 1 nov · No necesitas ropa nueva para verte mejor ═════════ -->
+
+<section class="esc" id="sinropa-1">
+  <span class="num">Spoiler</span>
+  <h1>No necesitas <em>ropa nueva</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-pensando.png" alt="" style="width:680px; margin-top:80px">
+</section>
+
+<section class="esc" id="sinropa-2">
+  <img class="mini" src="../semana-01/niki/niki-pensando.png" alt="">
+  <span class="num">La creencia</span>
+  <h1>"Tengo que <em>comprar</em>"</h1>
+  <div class="card"><div class="eti">Por qué falla</div><p>Compras algo que le queda bien a otra persona, no a ti.</p></div>
+</section>
+
+<section class="esc" id="sinropa-3">
+  <img class="mini" src="../semana-01/niki/niki-ok.png" alt="">
+  <span class="num">La verdad</span>
+  <h1>Es <em>combinación</em>, no cantidad</h1>
+  <div class="card"><div class="eti">El dato</div><p>Cambia cómo combinas lo que ya tienes, y cambia todo.</p></div>
+</section>
+
+<section class="esc" id="sinropa-4">
+  <div class="big">0</div>
+  <h1>Prendas <em>nuevas</em> necesarias</h1>
+  <div class="card"><div class="eti">El truco</div><p>Combina lo de arriba con lo de abajo que nunca habías probado juntos.</p></div>
+</section>
+
+<section class="esc" id="sinropa-5">
+  <img class="mini" src="../semana-01/niki/niki-feliz.png" alt="">
+  <span class="num">Lo que sí cuesta</span>
+  <h1>Saber qué <em>combina</em></h1>
+  <div class="card"><div class="eti">Ahí entra Niki</div><p>Te dice qué funciona de lo que ya tienes en el clóset.</p></div>
+</section>
+
+<section class="esc" id="sinropa-6">
+  <span class="num">En 30 segundos</span>
+  <h1 style="font-size:84px">Con tu <em>clóset</em> actual</h1>
+  <div class="zoom"><img src="../semana-01/capturas/resultado.jpg" alt="" style="width:828px; left:0; top:0"></div>
+</section>
+
+<section class="esc" id="sinropa-7">
+  <h1>Pregúntale a <em>Niki</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-ok.png" alt="" style="width:600px; margin-top:40px">
+  <div class="cta">Pruébalo 3 días gratis</div>
+  <p class="url">holaniki.com</p>
+</section>
+
+<section class="esc" id="historia-sinropa">
+  <span class="num">Video nuevo</span>
+  <h1>No necesitas <em>ropa nueva</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-saludando.png" alt="" style="width:520px">
+  <div class="flecha">Pruébalo 3 días gratis
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#7A3E1D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate(180deg)"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </div>
+</section>
+
+<!-- ═════════ VIDEO 3 · Martes 3 nov · Cómo verte más seguro (búsqueda en TikTok) ═════════ -->
+
+<section class="esc" id="seguro-1">
+  <span class="num">Seguridad</span>
+  <h1>Cómo verte más <em>seguro</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-pensando.png" alt="" style="width:680px; margin-top:80px">
+</section>
+
+<section class="esc" id="seguro-2">
+  <img class="mini" src="../semana-01/niki/niki-pensando.png" alt="">
+  <span class="num">No es la ropa</span>
+  <h1>Es tu <em>postura</em> y tu mirada</h1>
+  <div class="card"><div class="eti">Por qué</div><p>La gente lee seguridad en cómo te paras, antes de ver qué llevas puesto.</p></div>
+</section>
+
+<section class="esc" id="seguro-3">
+  <img class="mini" src="../semana-01/niki/niki-ok.png" alt="">
+  <span class="num">El ajuste</span>
+  <h1>Hombros <em>atrás</em>, mirada al frente</h1>
+  <div class="card"><div class="eti">Truco</div><p>2 segundos antes de entrar a cualquier lugar.</p></div>
+</section>
+
+<section class="esc" id="seguro-4">
+  <div class="big">+1</div>
+  <h1>Una <em>media sonrisa</em></h1>
+  <div class="card"><div class="eti">Truco</div><p>Relaja la cara — la seriedad se lee como incomodidad.</p></div>
+</section>
+
+<section class="esc" id="seguro-5">
+  <img class="mini" src="../semana-01/niki/niki-feliz.png" alt="">
+  <span class="num">El resultado</span>
+  <h1>La gente <em>nota</em> tu presencia</h1>
+  <div class="card"><div class="eti">La clave</div><p>No es magia, es constancia en estos 3 ajustes.</p></div>
+</section>
+
+<section class="esc" id="seguro-6">
+  <span class="num">En 30 segundos</span>
+  <h1 style="font-size:84px">Niki te dice <em>qué falta</em></h1>
+  <div class="zoom"><img src="demo-resultado-crop.png" alt="" style="width:828px; left:0; top:0"></div>
+</section>
+
+<section class="esc" id="seguro-7">
+  <h1>Pregúntale a <em>Niki</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-ok.png" alt="" style="width:600px; margin-top:40px">
+  <div class="cta">Pruébalo 3 días gratis</div>
+  <p class="url">holaniki.com</p>
+</section>
+
+<section class="esc" id="historia-seguro">
+  <span class="num">Video nuevo</span>
+  <h1>Cómo verte más <em>seguro</em></h1>
+  <img class="niki" src="../semana-01/niki/niki-saludando.png" alt="" style="width:520px">
+  <div class="flecha">Pruébalo 3 días gratis
+    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#7A3E1D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate(180deg)"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </div>
+</section>
+
+</body>
+</html>
