@@ -11,12 +11,14 @@ ENCUENTREN cuando buscan en TikTok, y una situación que nunca habíamos tocado 
 
 **Qué hay en esta carpeta**
 - `carruseles.html` + las 8 imágenes ya exportadas (`impresion-1.png` a `-7.png` + `historia-impresion.png`) — el carrusel de esta semana, YA ARMADO, listo para subir.
-- Los 3 videos de abajo se arman en CapCut con las imágenes de `../semana-01/niki/` (Niki en 5 expresiones) y `../semana-01/capturas/` (pantallas reales de la app) — mismo método que las semanas 1 y 2.
-
-**Cómo se arma cada video (en CapCut, gratis):** Nuevo proyecto 9:16 → fondo de color naranja
-(#FF9457) o degradado → arrastra las imágenes de Niki y las capturas → agrega el texto en
-pantalla → en "Texto a voz" elige una voz en español → música del catálogo en volumen bajo
-(10-20%). Duración ideal: 20-30 segundos.
+- ✅ Los 3 videos YA ESTÁN ARMADOS con voz (2026-10-22, mismo método que las semanas anteriores:
+  escenas con Niki + capturas reales de la app, voz neural es-MX-DaliaNeural alegre) — nada que
+  armar en CapCut esta semana:
+  - `VIDEO-VIE23-postura-LISTO.mp4` (30.6s)
+  - `VIDEO-DOM25-combina-LISTO.mp4` (30.1s)
+  - `VIDEO-MAR27-amigos-LISTO.mp4` (31.0s)
+  Solo falta: revisarlos tú una vez (que se vean y escuchen bien) y subirlos cada uno en su día.
+  Las escenas fuente quedaron en `videos.html` por si hace falta rehacer alguna.
 
 **Links para la biografía (sin cambios):**
 - TikTok: sin enlace tocable todavía (bio con texto "👉 holaniki.com")

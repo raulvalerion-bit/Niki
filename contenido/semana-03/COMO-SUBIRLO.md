@@ -22,9 +22,9 @@ Pruébalo 3 días gratis en holaniki.com 🧡
 | Día | Pieza | Archivos |
 |---|---|---|
 | **Mié 21** · 7 pm | 🖼️ Carrusel "5 señales de buena impresión" | `impresion-1.png` … `impresion-7.png` + historia `historia-impresion.png` |
-| **Vie 23** · 7 pm | 🎬 Video "Cómo mejorar tu postura" | armar en CapCut con `GUIONES.md` |
-| **Dom 25** · 7 pm | 🎬 Video "Cómo saber si tu outfit combina" | armar en CapCut con `GUIONES.md` |
-| **Mar 27** · 7 pm | 🎬 Video "Qué ponerte para salir con amigos" | armar en CapCut con `GUIONES.md` |
+| **Vie 23** · 7 pm | 🎬 Video "Cómo mejorar tu postura" | ✅ LISTO: `VIDEO-VIE23-postura-LISTO.mp4` |
+| **Dom 25** · 7 pm | 🎬 Video "Cómo saber si tu outfit combina" | ✅ LISTO: `VIDEO-DOM25-combina-LISTO.mp4` |
+| **Mar 27** · 7 pm | 🎬 Video "Qué ponerte para salir con amigos" | ✅ LISTO: `VIDEO-MAR27-amigos-LISTO.mp4` |
 
 **Cómo subir (igual que las semanas 1 y 2):**
 - **TikTok:** tiktok.com/upload → subir → pegar el texto de TikTok → Publicar → comentario fijado.
@@ -57,9 +57,9 @@ Pruébalo 3 días gratis en holaniki.com 🧡
 
 ---
 
-## 🎬 Viernes 23 — Video "Cómo mejorar tu postura"
+## 🎬 Viernes 23 — Video "Cómo mejorar tu postura" (YA ARMADO)
 
-Guion completo y frase para la voz en `GUIONES.md` (Video 1).
+Archivo: `VIDEO-VIE23-postura-LISTO.mp4` (30.6s, con voz). Solo revísalo y súbelo.
 
 **Texto TikTok:**
 ```
@@ -77,9 +77,9 @@ Tu postura habla antes que tú 🧍 3 ajustes simples que cambian cómo te perci
 
 ---
 
-## 🎬 Domingo 25 — Video "Cómo saber si tu outfit combina"
+## 🎬 Domingo 25 — Video "Cómo saber si tu outfit combina" (YA ARMADO)
 
-Guion completo y frase para la voz en `GUIONES.md` (Video 2). Este es el que apunta a que te
+Archivo: `VIDEO-DOM25-combina-LISTO.mp4` (30.1s, con voz). Este es el que apunta a que te
 encuentren cuando buscan en TikTok — dice la frase clave completa al inicio.
 
 **Texto TikTok:**
@@ -98,9 +98,9 @@ Cómo saber si tu outfit combina, sin preguntarle a nadie (y sin dudar frente al
 
 ---
 
-## 🎬 Martes 27 — Video "Qué ponerte para salir con amigos"
+## 🎬 Martes 27 — Video "Qué ponerte para salir con amigos" (YA ARMADO)
 
-Guion completo y frase para la voz en `GUIONES.md` (Video 3).
+Archivo: `VIDEO-MAR27-amigos-LISTO.mp4` (31.0s, con voz).
 
 **Texto TikTok:**
 ```
