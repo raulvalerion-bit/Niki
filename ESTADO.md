@@ -16,6 +16,15 @@ semanas para confirmar si el patrón se sostiene, cuidando los mismos 3 riesgos 
 lunes 16-nov publicar el carrusel "La foto de perfil para apps de citas" (ya armado, calendario sin
 cambios); miércoles 18 el video del reencuentro con compañeros de colegio.
 
+idea:mas-fotos-reales — 2026-11-15: el dueño propuso, para la próxima pieza que use el experimento
+de foto real, usar 2 fotos bien elegidas (ej. una de un hombre y una de una mujer) en vez de solo 1
+— su razón: una sola foto se ve pobre/escasa dentro del carrusel. Sin resolver todavía (el dueño
+quiere pensarlo con calma); se retoma el martes 17-nov junto con la revisión de resultados del
+carrusel del lunes 16. Recordar al retomar: mismos 3 riesgos ya documentados arriba (diluir el
+diferenciador — Niki da feedback personalizado, no tips genéricos de cuenta de moda; cada foto debe
+venir de un banco gratis de uso comercial tipo Unsplash/Pexels, verificada antes de usarse igual que
+la primera; vigilar si fotos reales disparan la etiqueta "contenido hecho con IA" de TikTok/IG).
+
 Última actualización anterior (2026-11-12) — El dueño publicó hoy jueves el video "La primera comida con la
 familia de su pareja" (`VIDEO-SAB14-comidafamilia-LISTO.mp4`) en TikTok + Meta (Facebook+Instagram)
 + historia de Instagram con su enlace (`?src=ig_comidafamilia`) — se confundió de día (ese video
