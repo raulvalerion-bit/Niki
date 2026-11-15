@@ -1,5 +1,244 @@
-# ESTADO — Niki (AI Image & Outfit Feedback)
-Última actualización: 2026-10-22 — SEGURIDAD: cerrado el abuso del formulario de login. Al revisar
+Última actualización: 2026-11-15 — REVISIÓN DE RESULTADOS: el carrusel "La fiesta de fin de año del
+trabajo" (el experimento con foto real integrada, publicado sábado 14-nov 18:55) es, con menos de un
+día en línea, el MEJOR resultado del canal hasta ahora — 379 vistas, 1 me gusta, 0 comentarios
+(récord previo: 235). Lectura con cuidado: todo el canal viene en tendencia de subida estas últimas
+semanas (el resumen de 7 días del 7 al 13-nov ya mostraba +35.2% de vistas totales vs. la semana
+anterior, antes de que esta pieza existiera), así que el salto no se puede atribuir 100% a la foto
+real — puede ser una mezcla de "el canal está agarrando tracción" + "la foto ayudó". Aun así es una
+señal clara A FAVOR de seguir probando el formato. El video "La primera comida con la familia de su
+pareja" (12-nov) va en 146 vistas/1 comentario a 3 días — dentro del rango normal, sin nada fuera de
+lo común. Meta (Facebook, 18 oct-14 nov): sigue el mismo problema de siempre, empeorando en términos
+relativos (23 vistas totales en 28 días, -87.9%; 0 visitas a la página; 0 seguidores nuevos; 5
+interacciones, todas de no seguidores) — cuenta nueva, Meta sigue sin repartir a gente que no la
+sigue, nada nuevo que investigar. DECISIÓN: probar la foto real en 1-2 piezas más de las próximas
+semanas para confirmar si el patrón se sostiene, cuidando los mismos 3 riesgos ya documentados
+(diluir el diferenciador, derechos de autor de la foto, etiqueta de contenido IA). Siguiente paso:
+lunes 16-nov publicar el carrusel "La foto de perfil para apps de citas" (ya armado, calendario sin
+cambios); miércoles 18 el video del reencuentro con compañeros de colegio.
+
+Última actualización anterior (2026-11-12) — El dueño publicó hoy jueves el video "La primera comida con la
+familia de su pareja" (`VIDEO-SAB14-comidafamilia-LISTO.mp4`) en TikTok + Meta (Facebook+Instagram)
++ historia de Instagram con su enlace (`?src=ig_comidafamilia`) — se confundió de día (ese video
+estaba planeado para el sábado 14, no para hoy). SOLUCIÓN ACORDADA: en vez de duplicar publicación
+hoy o perder una pieza, se intercambió el orden — el carrusel "La fiesta de fin de año del trabajo"
+(el del experimento con foto real) se MUEVE de jue 12 a sáb 14; el resto del calendario (lun 16
+carrusel perfilcitas, mié 18 video reencuentro) sigue igual. Calendario actualizado en
+`contenido/semana-06/COMO-SUBIRLO.md`. Aún sin datos del video de hoy (muy reciente). ✅ Comentario fijado en TikTok confirmado por el
+dueño 2026-11-12. Nada pendiente de este video. Siguiente paso: sábado 14, publicar el
+carrusel de la fiesta; más adelante revisar resultados (foco: ¿el experimento de la foto real
+superó o quedó por debajo del rango normal del carrusel?).
+
+Última actualización anterior (2026-11-10) — CHECKPOINT DE SEMANA 5 CERRADO. Resultados finales de las 3
+piezas de semana 5 (TikTok): "La boda de un amigo" (video narrado, jue 5-nov) 80 vistas/1 comentario
+— el primer comentario real que recibe alguna pieza del canal, dentro del rango normal (74-84) —;
+"La primera cita" en CARRUSEL (sáb 7-nov) 154 vistas; "La primera cita" en VIDEO narrado, mismo
+guion (lun 9-nov) 119 vistas. VEREDICTO: el formato narrado por sí solo ni gana ni pierde claro
+contra el rango de siempre, pero SÍ hay ganador claro entre formatos con el mismo guion — el
+carrusel superó al video por ~30% (154 vs 119). Meta (Facebook, 13 oct-9 nov): sigue plano — 38
+vistas (-78%), 0 seguidores nuevos, 0 visitas a la página, 5 interacciones (todas de no-seguidores)
+— mismo problema de siempre (cuenta nueva, Meta no reparte a no-seguidores), nada nuevo. DECISIÓN
+PARA SEMANA 6: seguir con historias narradas, priorizando CARRUSEL sobre video cuando el guion lo
+permita. IDEA NUEVA APROBADA POR EL DUEÑO: un seguidor sugirió acompañar el contenido con fotos
+reales de outfits (como hacen cuentas de moda tipo revista) en vez de solo texto+mascota. Se le
+explicaron 3 riesgos antes de aprobar: (1) diluye el diferenciador — esas cuentas dan tips
+genéricos, Niki da feedback personalizado a la foto de cada quien; (2) NO se pueden usar fotos de
+otras cuentas/Pinterest (derechos de autor) — solo bancos gratis de uso comercial (Unsplash/Pexels);
+(3) hoy se usa la mascota caricatura A PROPÓSITO para NO necesitar la etiqueta "contenido hecho con
+IA" de TikTok/IG — hay que revisar si fotos realistas la disparan. El dueño APROBÓ probarlo en UNA
+sola pieza de semana 6 (no reemplazar el formato completo), cuidando esos 3 riesgos — Niki se queda
+como quien da el consejo, la foto real es solo apoyo visual del outfit del que habla. ✅ LOTE DE
+SEMANA 6 ARMADO Y COMPLETO en `contenido/semana-06/`: carrusel "La fiesta de fin de año del trabajo"
+(experimental, con 1 foto real integrada en la lámina 3 — hombre con blazer gris, de Pexels,
+licencia gratuita de uso comercial sin atribución obligatoria: pexels.com/photo/confident-man-in-
+stylish-gray-blazer-39147536, verificada antes de usarla) + video "La primera comida con la familia
+de su pareja" (32.7s) + carrusel "La foto de perfil para apps de citas" + video "El reencuentro con
+compañeros del colegio" (36.4s). Mismo método de siempre (voz es-MX-DaliaNeural con msedge-tts@2.1.1,
+sin bloqueos esta vez; ffmpeg-static + zoompan). Verificado con capturas de fotogramas — sin cortes
+de texto. Defecto encontrado de paso (no corregido en lo ya publicado): el carrusel de semana-05
+(`citac-3.png`, ya en producción con 154 vistas) tiene el mismo bug de overlap del ícono mini de
+Niki sobre el título que ya se había arreglado en los videos pero nunca se replicó en los carruseles
+— corregido en el `carrusel.html` de semana-06 (regla `max-width:620px` en títulos con ícono mini);
+pendiente de decidir si vale la pena corregir también el archivo viejo de semana-05 (ya publicado,
+sin urgencia real). Calendario: jue 12 carrusel fiesta, sáb 14 video comidafamilia, lun 16 carrusel
+perfilcitas, mié 18 video reencuentro — todo documentado en `contenido/semana-06/COMO-SUBIRLO.md`.
+✅ El dueño revisó los 2 videos (voz) y las 4 piezas — todo aprobado 2026-11-10. Pendiente del
+dueño: subir cada pieza en su día según el calendario. Racha de cadencia: 6 semanas seguidas con el
+lote completo. Siguiente sesión: revisar resultados de semana 6 (foco: ¿el experimento de la foto
+real superó o quedó por debajo del rango normal del carrusel?).
+
+Última actualización anterior (2026-11-07, revisión a mitad de semana 5) — el dueño publicó hoy el carrusel
+"La primera cita" (sábado 7-nov) en TikTok + Meta (FB/IG) + historia de IG, con su comentario fijado;
+muy reciente (3 vistas en TikTok), todavía sin lectura posible. Se revisó cómo le fue al primer video
+narrado de la semana, "La boda de un amigo" (jueves 5-nov): TikTok 78 vistas + 1 comentario — el
+PRIMER comentario real que recibe alguna pieza del canal hasta ahora (antes todas en cero). Queda en
+el mismo rango que las últimas piezas (74-84 vistas): ni ganador claro ni fracaso, así que con un solo
+dato todavía no se puede decir si el formato narrado (Niki contando una mini-historia) funciona mejor
+o peor que el de tips en lista — falta el video "La primera cita" (lunes 9-nov) para comparar también
+carrusel vs. video del mismo guion. Meta (Facebook, últimos 28 días: 10 oct - 6 nov): sigue igual de
+bajo — 8 visitantes (-93%), 0 visitas a la página, 5 interacciones (todas de no-seguidores), 6
+reproducciones de 3 s, 0 conversaciones — mismo problema de siempre (cuenta nueva, Meta no reparte a
+no-seguidores), nada nuevo que investigar. Siguiente paso: esperar al lunes 9-nov (video "La primera
+cita") y hacer ahí la comparación completa narrado-video vs. narrado-carrusel vs. el resto de la
+semana. ACORDADO CON EL DUEÑO: se retoma el martes 10-nov para revisar los resultados completos de
+la semana (acaba de confirmar el plan).
+
+Última actualización anterior (2026-11-03, cierre de sesión) — PENDIENTES SUELTOS DE SEMANA 4 RESUELTOS: el
+dueño confirma que ya subió, en cada plataforma, todo lo que había quedado pendiente a mano de
+semana 4 (comentario fijado en TikTok + historia de IG del video "viaje", historia de IG del video
+"sinropa", y las publicaciones del video "seguro" programado para hoy martes 3-nov). Solo queda una
+historia de IG por subir hoy (la del video "seguro", publicado hoy) — el dueño la sube en los
+próximos minutos por su cuenta, sin bloquear nada. ▶️ Nada pendiente de mi lado. Siguiente sesión:
+jueves 5-nov, publicación del video "La boda de un amigo" (primera pieza del lote de semana 5, ver
+`contenido/semana-05/COMO-SUBIRLO.md`).
+
+Última actualización anterior (2026-11-03, antes) — CHECKPOINT DE SEMANA 4 CERRADO + PRIMERA PIEZA DE SEMANA 5
+ARMADA: se revisaron los números finales de TikTok (semana 4: "amigos" 158 vistas sigue siendo la
+más fuerte, "combina" 98, "viaje" 84, el carrusel "demo" que muestra la app por dentro 82 y el
+video nuevo "sinropa" 74) y de Meta (14 reproducciones de 3s en 28 días, 0 conversaciones, 0
+pedidos — mismo problema de siempre, sin cambios). VEREDICTO: el carrusel "demo" NO superó al
+contenido de situación concreta — quedó entre los más bajos de la semana. Decisión: NO repetir el
+formato "por dentro de la app" por ahora; seguir con situaciones concretas. El dueño propuso una
+idea nueva para semana 5: videos narrados por Niki contando una mini-historia (en vez de tips en
+lista). Se definió junto con él la primera: "La primera cita" — alguien le escribe a Niki antes de
+su cita preguntando cómo verse mejor, ella recomienda un look casual-moderno (camisa, pantalón,
+suéter, 1 accesorio) para un chico de 22-28 años. ⚠️ AJUSTE DE ALCANCE hecho en la sesión: el
+dueño quería que Niki también dijera DÓNDE comprar cada prenda — se le explicó que la app no
+recomienda tiendas (solo da feedback de outfit/postura/actitud por foto) y, con su OK, el video
+quedó en solo estilo, sin tiendas ni marcas, para no prometer algo que el producto no hace.
+LOTE COMPLETO DE SEMANA 5 ARMADO (mismo método de siempre: escenas en `videos.html`/`carrusel.html`,
+voz es-MX-DaliaNeural +14%/+7% con msedge-tts@2.1.1, ensamblado con ffmpeg-static + zoompan sutil,
+todo en una carpeta temporal fuera del proyecto): `VIDEO-primeracita-LISTO.mp4` (35.3s, historia
+"La primera cita"), el mismo guion llevado a carrusel (`carrusel.html` → `citac-1..6.png` +
+`historia-citac.png`, para comparar qué formato funciona mejor con historias narradas), y
+`VIDEO-boda-LISTO.mp4` (37.8s, segunda historia — ángulo nuevo: boda/evento formal ajeno). Defecto
+encontrado y corregido en el camino: en la escena 2 del primer video el título se superponía con la
+carita de Niki (mini-ícono superior derecho) — se acortó el texto ("Así empezó" en vez de la
+pregunta completa, que ya está en el recuadro de cita debajo) y se agregó una regla CSS
+(`.esc:has(.mini) h1 { padding-right }`) para que no vuelva a pasar en escenas futuras con ese mismo
+patrón — confirmado sin overlap en las 7 escenas del video de la boda que reusan el mismo patrón.
+Verificado con capturas de varios fotogramas de cada pieza — sin cortes de texto. `GUIONES.md` de
+semana-05 documenta los 3 guiones completos y la regla de "sin tiendas" (el dueño quería que Niki
+recomendara dónde comprar cada prenda; se explicó que la app no hace eso — solo feedback de
+outfit/postura/actitud por foto — y con su OK el contenido quedó en solo estilo, sin tiendas ni
+marcas). ✅ El dueño revisó las 3 piezas ("quedaron muy bien los dos") y se confirmó el calendario de
+publicación — la boda primero, por ser terreno sin explorar: **jueves 5 nov** video "La boda de un
+amigo" (`VIDEO-JUE05-boda-LISTO.mp4`), **sábado 7 nov** carrusel "La primera cita" (`citac-1..6.png`
++ `historia-citac.png`), **lunes 9 nov** video "La primera cita" (`VIDEO-LUN09-primeracita-LISTO.mp4`)
+— todas a las 7 pm, mismo ritmo de cada 2 días de semanas anteriores. Los 2 videos se renombraron
+con el prefijo de día para seguir la convención de semanas pasadas. `contenido/semana-05/
+COMO-SUBIRLO.md` ya tiene los textos listos para copiar en TikTok/Meta, los enlaces de historia de
+IG por pieza (`ig_boda`, `ig_primeracitac`, `ig_primeracita`) y el comentario fijado. Pendiente del
+dueño: subir cada pieza en su día.
+
+Última actualización anterior (2026-11-01) — REVISIÓN DE ESTADÍSTICAS A MITAD DE SEMANA 4 (no es el
+checkpoint final, ese es el 3-nov): el dueño compartió capturas de TikTok Studio y Meta Business
+Suite. TikTok, sus 4 piezas más recientes: "amigos" (27-oct) 158 vistas/2 me gusta — la más fuerte
+—, "combina" (25-oct) 98, "viaje" (30-oct) 84, y el carrusel NUEVO "demo" (30-oct, el que por
+primera vez muestra la app por dentro) 81 — quedó el MÁS BAJO de las 4, pero lleva solo 2 días, así
+que no es concluyente todavía (el checkpoint sigue siendo el 3-nov, como estaba planeado). Cero
+comentarios de espectadores en las 4 piezas. Meta (Facebook, últimos 28 días): apenas 13
+reproducciones de 3 s en TODO el mes, 0 conversaciones, 0 conversiones — confirma el mismo problema
+ya diagnosticado antes (cuenta de IG nueva, Meta no reparte a no-seguidores), nada nuevo, no se
+investiga más. Plan acordado: ESPERAR al martes 3-nov para decidir si se repite el formato "muestra
+la app por dentro" con otras pantallas (Hábitos, Perfil, Racha). Dueño va a terminar a mano, hoy,
+lo último de esta semana: historia de IG + comentario fijado en TikTok del video "viaje" (pendiente
+desde el 30-oct) y la historia de IG del video "sinropa" (hoy). ⚠️ IDEA NUEVA para semana 5 (sin
+definir todavía, se retoma el 3-nov): el dueño propuso probar videos narrados con Niki como
+protagonista contando una mini-historia (en el feed normal, mismo alcance de siempre — NO son
+Historias efímeras de 24h de IG/TikTok, eso se descartó en la conversación por no traer gente
+nueva). Encaja con el patrón ya usado de probar una variante nueva cada semana; falta decidir el
+guion/ocasión concreta cuando se retome.
+
+Última actualización anterior (2026-10-30, antes) — PUBLICACIÓN DE SEMANA 4 EN CURSO, CON RETRASO POR CORTE DE LUZ:
+el dueño tuvo un corte de electricidad desde el miércoles 28 temprano hasta el jueves 29 (se
+restableció el 30 por la mañana) y no pudo publicar el carrusel "demo" que estaba programado para
+el miércoles. Plan acordado hoy: publicar el carrusel YA (aunque sea 2 días tarde — lo que importa
+es que salga esta semana) y seguir con el video del viernes a las 7 pm como estaba previsto
+(programado o en vivo, según disponibilidad del dueño). ✅ Carrusel "demo" PUBLICADO en TikTok
+2026-10-30. Al publicarlo en Meta Business Suite (Facebook+Instagram) apareció un bloqueo NUEVO
+(no visto en semanas anteriores) — ver `meta:limite-enlaces-mensual` en Problemas conocidos — se
+resolvió quitando el enlace tocable del texto (el texto "holaniki.com" se mantuvo visible) y el
+dueño publicó. ✅ Historia de Instagram del carrusel publicada (`?src=ig_demo`). ✅ Los 3 videos restantes de
+semana-04 (viaje 30-oct, sinropa 1-nov, seguro 3-nov) quedaron PROGRAMADOS para las 7 pm de su día
+— en TikTok sin problema desde la laptop; en Meta la laptop NO dejó programar reels (mismo tropiezo
+ya conocido de semanas anteriores), se resolvió programando desde la app de Business Suite del
+CELULAR, igual que la vez pasada. ⛔ PENDIENTE (no se puede hacer antes porque los posts no están
+en vivo todavía): el día que cada video se publique solo, a mano: fijar el comentario en TikTok +
+subir la historia de IG con su enlace (`?src=ig_viaje` hoy, `?src=ig_sinropa` domingo,
+`?src=ig_seguro` martes). Dueño se reconecta el domingo 1-nov.
+
+Última actualización anterior (2026-10-26, más tarde) — SEMANA 4 DE CONTENIDO ARMADA (28 oct - 3 nov),
+lote completo en `contenido/semana-04/`: carrusel "Así se ve tu Check de Presencia, paso a paso"
+(ÁNGULO NUEVO — primera vez que el contenido muestra la app real por dentro, con 3 capturas
+tomadas hoy mismo de la cuenta de prueba, no mockups) + 3 videos con voz ya armados
+(`VIDEO-VIE30-viaje-LISTO.mp4` 33.5s, `VIDEO-DOM01-sinropa-LISTO.mp4` 32.4s,
+`VIDEO-MAR03-seguro-LISTO.mp4` 31.5s). Mix decidido en FASE 1 con el dueño (aprobó la propuesta):
+1 demo (nunca probado) + 1 resultado con ocasión nueva (viaje/vacaciones, nunca tocada) + 1
+contra-intuitivo (nunca probado — ataca la objeción "ya gasté dinero en ropa y no cambió nada") +
+1 SEO continuando la búsqueda en TikTok (frase nueva "cómo verte más seguro"). src por pieza:
+`ig_demo`, `ig_viaje`, `ig_sinropa`, `ig_seguro`. Racha de cadencia: 4 semanas seguidas con el
+lote completo (carrusel + 3 videos). Señal a mirar el 3 de noviembre: si el carrusel "demo" supera
+a los carruseles de "tips" anteriores — de ser así, repetir el formato con otras pantallas (Hábitos,
+Perfil, Racha); además seguir vigilando si Vercel/Supabase siguen en 0 visitas reales tras 4
+semanas (ver nota en COMO-SUBIRLO.md de semana-04 sobre el límite real de TikTok sin enlace
+tocable). Pendiente del dueño: revisar los 3 videos y subir el lote cada uno en su día.
+Nota técnica para la próxima vez que haga falta voz: `msedge-tts@2.1.1` (no 2.1.0) sigue
+funcionando — mismo hallazgo que el de esta tarde con el video de afiliados.
+
+Última actualización anterior (2026-10-26, tarde) — SEMANA 3 PUBLICADA COMPLETA + OUTREACH DE AFILIADOS ENVIADO A
+LOS 5, SIN RESPUESTA TODAVÍA: el dueño confirma que subió y publicó los 2 videos de semana-03 que
+quedaban (`VIDEO-VIE23-postura-LISTO.mp4` del viernes 23 y `VIDEO-DOM25-combina-LISTO.mp4` del
+domingo 25); el tercero (`VIDEO-MAR27-amigos-LISTO.mp4`, martes 27) el dueño ya lo DEJÓ PROGRAMADO
+en TikTok para mañana porque va a estar fuera. Racha de cadencia semanal: semana 3 completa.
+Reclutamiento de afiliados: el dueño envió el video (voz propia, ver `tts:msedge-roto` abajo) a los
+5 candidatos (3 al inicio + 2 que faltaban) — ninguno ha respondido todavía. Feedback nuevo de
+cercanos del dueño: la voz propia "no se escucha bien" en ese video y piden que sea la voz de Niki
+(Dalia) en vez de la del dueño — ✅ RESUELTO en esta misma sesión: `msedge-tts` volvió a conectar
+actualizando a la versión 2.1.1 (ver `tts:msedge-roto` para el detalle), y ya existe
+`contenido/reclutamiento-afiliados/VIDEO-reclutamiento-NIKI-LISTO.mp4` con la voz de Niki, listo
+para que el dueño lo revise y lo reenvíe a los 5 candidatos. ✅ RESUELTO — Meta Business Suite: el dueño programó el reel de TikTok sin problema, pero en la
+versión de COMPUTADORA de Business Suite no le aparecía la opción de programar el reel en IG/FB
+(cuenta e Instagram bien vinculados, no era permiso ni conexión). Probó en la app de Business
+Suite del CELULAR y ahí SÍ existe "programar para más tarde" en reels — quedó programado desde ahí.
+Lección para la próxima vez que pase: si falta "Programar" en reels desde la computadora, probar
+primero la app de Business Suite del celular antes de investigar más.
+
+Última actualización anterior (2026-10-23, noche) — VIDEO DE RECLUTAMIENTO DE AFILIADOS TERMINADO: las 6
+escenas visuales (`contenido/reclutamiento-afiliados/video.html` + `reclu-1.png` a `reclu-6.png`,
+mismos tokens de FICHA-ARTE que semana-03) se armaron con la voz REAL del dueño (no la de Niki/
+Dalia — ver "tts:msedge-roto" abajo, el servicio de Microsoft siguió bloqueado toda la sesión).
+Camino real: CapCut Pro pidió plan de pago para "texto a voz" → se intentó grabar la voz del dueño
+DENTRO de CapCut web (3 intentos, nunca grabó audio real pese a permisos de micrófono) → se cambió
+de método: grabó los 6 audios con la grabadora del celular (`.m4a`), los pasó a la laptop
+(`Z Rentas Inteligentes/1.m4a`…`6.m4a`), se convirtieron a mp3 simple (`ffmpeg-static`, ya que
+CapCut daba "No se pudo aplicar la transcodificación" con los .m4a originales pese a ser AAC
+válido — causa no confirmada, posible límite de su procesamiento en la nube) → el dueño los subió,
+los acomodó en la línea de tiempo y exportó. Video final verificado por el dueño, en su laptop,
+pendiente de pasarlo aquí o solo usarlo localmente para el envío 1 a 1. Decisión a propósito: para
+este mensaje PRIVADO (no es contenido público) se aceptó la voz real del dueño en vez de la de Niki
+— no aplica a los videos semanales públicos, que siguen con Dalia en cuanto el servicio regrese.
+Siguiente paso: enviar el video + mensaje personalizado a los 5 candidatos (sección de abajo).
+
+Última actualización anterior (2026-10-22, tarde) — SEMANA 3 DE CONTENIDO: los 3 videos que faltaban
+quedaron ARMADOS con voz (antes solo tenían guion en `GUIONES.md`, pendientes de CapCut):
+`contenido/semana-03/VIDEO-VIE23-postura-LISTO.mp4` (30.6s), `VIDEO-DOM25-combina-LISTO.mp4`
+(30.1s), `VIDEO-MAR27-amigos-LISTO.mp4` (31.0s). Mismo método de siempre: escenas nuevas en
+`contenido/semana-03/videos.html` (reutilizando Niki y capturas de `semana-01`), exportadas a PNG
+con `scripts/exportar-piezas.mjs`, voz es-MX-DaliaNeural (rate +14%, pitch +7%) generada con
+msedge-tts 2.1.0 (instalado en carpeta temporal fuera del proyecto, igual que semanas pasadas —
+2.1.0 YA conecta bien, no hizo falta el parche del 13-oct) + ensamblado con ffmpeg-static.
+Verificado con 3 capturas de fotogramas (apertura, tarjeta de texto, resultado) — se ven
+correctos, sin cortes ni texto desbordado. `GUIONES.md` y `COMO-SUBIRLO.md` de semana-03
+actualizados para reflejar que ya están armados. Pendiente del dueño: revisar los 3 (que se vean
+y escuchen bien) y subirlos cada uno en su día (Vie 23, Dom 25, Mar 27, 7 pm) con el mismo
+comentario fijado + historia de siempre.
+
+También HOY: se armó el material de reclutamiento de afiliados que el dueño pidió (ver idea
+"idea:afiliados-cta" en Problemas conocidos) — guion del video con Niki + mensaje de outreach en
+`docs/copy/reclutamiento-afiliados.md`. El dueño está buscando sus 5-10 creadores candidatos por
+su cuenta (tarea que requiere su ojo, no se puede automatizar) — queda en espera de que los pase.
+
+Última actualización anterior (misma fecha) — SEGURIDAD: cerrado el abuso del formulario de login. Al revisar
 Supabase buscando el "primer registro real" que el dueño creyó ver desde TikTok, se encontraron 22
 cuentas creadas en la última semana (de 23 totales, sin contar la del dueño) con `objetivo IS NULL`
 (ninguna completó el onboarding), cero eventos en event_log, y correos sin sentido para el nicho
@@ -14,9 +253,12 @@ daña la reputación del dominio de envío y puede tirar a spam los correos impo
 por IP cada 15 min) + nueva ruta `app/api/auth/solicitar-codigo` (valida con la función antes de
 llamar a `signInWithOtp`) + `app/login/page.tsx` ya NO llama a Supabase directo desde el navegador,
 pasa por esa ruta. Probado en real: 5 solicitudes seguidas OK, la 6ª bloqueada (429), datos de
-prueba borrados. `tsc` + `npm run build` limpios. Pendiente de decidir: ¿purgar las 22 cuentas
-fantasma de `profiles`/`auth.users`? (no hacen daño por sí solas, pero ensucian cualquier métrica
-futura de registros — preguntar al dueño antes de borrar cuentas, aunque sean basura, por si acaso).
+prueba borrados. `tsc` + `npm run build` limpios. ✅ LIMPIEZA HECHA 2026-10-22: el dueño pidió borrar las cuentas fantasma. Se identificaron 21 de
+las 22 sospechosas con 0 eventos y 0 checks (el patrón limpio del bot); la 22ª (`raul_valerio@yahoo.com`,
+creada 2026-09-27) tenía 2 eventos reales — es una cuenta de prueba del propio dueño, NO del bot, se
+dejó intacta a propósito. Las 21 se borraron de `auth.users` (cascada a `profiles` por FK `ON DELETE
+CASCADE`, confirmado en `pg_constraint` antes de borrar). Verificado: `public.profiles` quedó en 2
+filas (el admin del dueño + su cuenta de prueba de yahoo). Total de usuarios reales hoy: 0.
 
 Última actualización anterior (2026-10-21) — revisión rápida del panel de TikTok semana 3 (dueño): el video
 "Entrevista de trabajo, parte 2" (18-oct) mostraba 0 vistas y no aparecía al revisar desde el
@@ -676,26 +918,134 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
 - Cuando exista la app interna: montar los screenshots reales en el carrusel de la landing y volver a pasar el revisor-visual para cerrar esa puerta del todo
 
 ## Problemas conocidos ⚠️
+- meta:limite-enlaces-mensual — 2026-10-30: al publicar el carrusel "demo" de semana-04 desde Meta
+  Business Suite (Facebook+Instagram, "Crear publicación"), apareció por primera vez el aviso
+  "Quedan 0 enlaces" — Meta limita las cuentas SIN "Meta One" (su suscripción de pago) a solo 2
+  publicaciones al mes con enlace tocable en el texto; se renuevan el día 1 de cada mes. No había
+  aparecido antes porque el ritmo normal (1 carrusel + 3 videos/semana, todos con "holaniki.com" en
+  el texto) supera fácil las 2/mes — probablemente ya se venía acumulando semanas atrás sin que lo
+  notáramos (o Meta lo activó recién para esta cuenta). Solución usada: botón "Eliminar enlace" —
+  SOLO quita el comportamiento de enlace tocable, el texto "holaniki.com" se queda visible igual
+  (verificado por el dueño tras publicar). Decisión tomada: NO activar Meta One por ahora (cuesta
+  dinero, no se decide sin más información) — se sigue publicando en Meta con "Eliminar enlace"
+  (texto plano, igual que TikTok) y el enlace tocable real sigue viniendo de la HISTORIA de
+  Instagram (sticker Enlace), que no tiene este límite. Si en el futuro se quiere usar las 2
+  publicaciones con enlace real del mes, reservarlas para las piezas de mayor alcance esperado (ej.
+  el carrusel, que históricamente es el formato más fuerte) en vez de gastarlas en los videos.
+- tts:msedge-roto — 2026-10-23: armando el video de reclutamiento de afiliados, el paso de VOZ
+  (msedge-tts 2.1.0, el mismo método de semana-01/02/03) dejó de conectar: el servidor de Microsoft
+  responde 200 vacío (antes daba 403) para CUALQUIER variante probada — el token original, una
+  versión más nueva tomada del proyecto hermano en Python (`rany2/edge-tts`), y hasta esperando
+  20s por si era un límite temporal de tanto reintentar. Se descartó que sea el reloj del sistema
+  (coincide con la hora del servidor) o la versión del paquete (es la misma 2.1.0 que SÍ conectó el
+  2026-10-22). Conclusión: Microsoft está bloqueando esta conexión ahora mismo desde este lado, no
+  es un bug de código que se arregle con más intentos. Las 6 imágenes del video YA ESTÁN listas y
+  revisadas en `contenido/reclutamiento-afiliados/` (`video.html` + `reclu-1.png` a `reclu-6.png`).
+  Pendiente de decidir con el dueño la próxima sesión: (a) reintentar más tarde por si es temporal,
+  (b) armar este video sin el truco, narrándolo en CapCut del celular con su voz integrada (como se
+  hizo el Video 1 de semana-01), o (c) evaluar un proveedor de voz de pago. Si esto se repite en la
+  próxima sesión de contenido semanal, es la misma causa, no un bug nuevo.
+  ACTUALIZACIÓN 2026-10-26: el dueño ya envió el video con su voz propia a los 5 candidatos, pero
+  pidió (con feedback de gente cercana: "la voz propia no se oye bien") que se vuelva a intentar la
+  voz de Niki/Dalia en este video.
+  ✅ RESUELTO 2026-10-26, misma sesión: msedge-tts 2.1.1 (acababa de salir, una versión arriba de la
+  2.1.0 que se rompió el 23-oct) SÍ conecta — causa confirmada: Microsoft rota el endpoint/token y
+  cada versión nueva del paquete lo sigue; no es una falla de red ni de este lado. Se generaron las
+  6 líneas con es-MX-DaliaNeural (mismo rate +14%/pitch +7% de siempre) y se armó el video completo
+  (imagen+voz por escena con ffmpeg, igual que semana-01/02/03) →
+  `contenido/reclutamiento-afiliados/VIDEO-reclutamiento-NIKI-LISTO.mp4` (44s, 1080x1920).
+  Verificado con 3 capturas de fotogramas (apertura, mitad, cierre) — se ven correctos, transición
+  limpia entre escenas. Pendiente del dueño: revisar que se oiga bien y reenviarlo a los 5
+  candidatos reemplazando el de su voz propia (no hace falta decirles nada, es el mismo mensaje con
+  mejor audio). Para la próxima vez que haga falta voz: instalar `msedge-tts@2.1.1` en vez de 2.1.0
+  (o la versión más nueva disponible en npm en ese momento — este bloqueo se repite porque Microsoft
+  frena versiones viejas del paquete, actualizar primero antes de investigar más).
+- idea:afiliados-cta — 2026-10-22: el dueño propuso una pieza de contenido con la mascota Niki
+  motivando a AFILIADOS a vender (no a clientes), estilo los videos que ya se publican. Pidió
+  investigarlo y dar recomendación la próxima sesión de DÓNDE queda mejor y CÓMO armar el kit.
+  Investigación ya hecha, lista para presentar: (1) `Kit-Afiliados-Niki.pdf` / `docs/copy/kit-afiliados.md`
+  YA tienen 5 ángulos, copys IG/TikTok, guion UGC, historias, 4 correos, FAQ y creativos — cubre
+  "qué le damos al afiliado para vender", no "cómo reclutamos/motivamos afiliados nuevos" (el hueco
+  real de la idea del dueño). (2) `docs/sistema/34-ADQUISICION-Y-TRAFICO.md` (PASO 4) es categórico:
+  el reclutamiento serio es OUTREACH DIRECTO 1 a 1 a creadores del nicho, NO contenido público
+  masivo — y "los afiliados serios eligen producto por conversión PROBADA"; el marketplace/contenido
+  público se activa DESPUÉS de que el checkout demuestre ventas reales. Niki hoy tiene 0 clientes
+  reales (confirmado en Supabase el mismo día). Recomendación a presentar: la pieza con Niki puede
+  servir como MATERIAL para ese outreach 1 a 1 (ej. un video corto que el dueño le manda directo a
+  3-10 creadores candidatos, parte del "dale todo masticado" del PASO 4), NO como publicación en el
+  feed público de clientes (mezclaría dos audiencias) ni como campaña masiva todavía (sin ventas que
+  mostrar, puede espantar a afiliados serios). Siguiente sesión: confirmar esto con el dueño y, si
+  aprueba, armar el guion/pieza + la lista de 3-10 creadores candidatos del nicho.
+  ACTUALIZACIÓN 2026-10-26: enviado a los 5 candidatos (3 + 2), cero respuestas hasta ahora. Normal
+  a tan pocos días — el outreach 1 a 1 de `34-ADQUISICION-Y-TRAFICO.md` no espera respuesta
+  inmediata. Si en ~1-2 semanas sigue sin respuesta de ninguno, siguiente paso: ampliar la lista a
+  más candidatos y/o probar un mensaje de seguimiento corto (no spamear el primero).
+  ACTUALIZACIÓN 2026-10-26 (más tarde): dueño confirma que el video con voz de Niki quedó
+  EXCELENTE. Plan del dueño (pendiente de él, no bloquea nada): reenviarlo a los mismos 5 + a
+  candidatos nuevos que encuentre, más tarde hoy/próximos días.
 - diseno:login — 2026-10-22: el linter de diseño (post-edit-diseno.sh) marca valores arbitrarios
   fuera de la escala 4·8·12·16·24·32·48·64 en `app/login/page.tsx` (text-[15px]/[10px]/[17px],
   rounded-[9px], max-w-[480px]) — TODOS preexistentes de la Sesión de servicios externos
   (2026-09-19), no tocados en el arreglo de rate-limit del 2026-10-22. Fuera de alcance de esa
   tarea (cambios mínimos); pendiente de un pulido aparte si se decide revisar `login` a fondo
   (pantalla secundaria, no una de las 4 del dinero).
-- veredicto:landing / veredicto:paywall — 2026-10-21: el hook pre-stop vuelve a marcarlos
-- veredicto:landing / veredicto:paywall — 2026-10-21: el hook pre-stop vuelve a marcarlos
-  CADUCADOS porque compara contra CUALQUIER .tsx más nuevo del repo, y la sesión del 2026-10-20
-  tocó `app/app/progreso/page.tsx`, `components/app/HoyInicio.tsx` y `components/app/MisionSemana.tsx`
-  (todos de Hoy/Progreso). Ni `app/page.tsx` (landing) ni `app/paywall/page.tsx` cambiaron desde
-  sus re-certificaciones del 2026-10-17 (landing LISTA 36/40·16/20·copy 19/20; paywall LISTA
-  37/40·18/20·copy 18/20) — mismo falso positivo ya documentado para paywall el 2026-10-17 (ver
-  nota de esa fecha abajo), ahora recurre también con landing por los mismos archivos ajenos. No
-  se re-renderizan porque el código real de esas 2 pantallas no cambió.
-- veredicto:onboarding — 2026-10-21: sigue NO LISTA por el puntaje automático (31/40·16/20·copy
-  17/20, docs/revisiones/onboarding-veredicto.md), pero el dueño lo aprobó DIRECTAMENTE viendo las
-  capturas en vivo el 2026-09-18 y de nuevo el 2026-10-17 ("yo la veo bien hasta ahora") — se
-  prioriza esa aprobación sobre el gate automático (detalle completo en la nota de 2026-10-17 más
-  abajo). Sin cambios de código en `app/onboarding/page.tsx` desde esa aprobación.
+- veredicto:landing / veredicto:paywall — 2026-10-26: RECONFIRMADO, mismo falso positivo que el
+  2026-10-22/21/17 — el hook pre-stop compara contra CUALQUIER .tsx más nuevo del repo (sigue
+  comparando contra `app/app/progreso/page.tsx`, `app/login/page.tsx` y `components/app/HoyInicio.tsx`,
+  pantallas ajenas), no contra cambios reales en landing/paywall. Ni `app/page.tsx` (landing) ni
+  `app/paywall/page.tsx` cambiaron desde sus re-certificaciones del 2026-10-17 (landing LISTA
+  36/40·16/20·copy 19/20; paywall LISTA 37/40·18/20·copy 18/20). Pospuesto a propósito otra vez,
+  sin costo real porque no hay nada que re-certificar.
+- veredicto:onboarding — 2026-10-26: RECONFIRMADO — sigue NO LISTA por el puntaje automático
+  (31/40·16/20·copy 17/20, docs/revisiones/onboarding-veredicto.md), pero el dueño lo aprobó
+  DIRECTAMENTE viendo las capturas en vivo el 2026-09-18 y de nuevo el 2026-10-17 ("yo la veo bien
+  hasta ahora") — se prioriza esa aprobación sobre el gate automático (detalle completo en la nota
+  de 2026-10-17 más abajo). Sin cambios de código en `app/onboarding/page.tsx` desde esa aprobación.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-01: RECONFIRMADO de nuevo
+  al retomar la sesión (mismo falso positivo de siempre: `git log -1` sobre `app/page.tsx`,
+  `app/paywall/page.tsx` y `app/onboarding/page.tsx` sigue apuntando al commit `ee5efb8` del
+  2026-10-17, ninguno cambió desde esa re-certificación; el hook compara contra .tsx ajenos como
+  `app/app/progreso/page.tsx`/`app/login/page.tsx`/`components/app/HoyInicio.tsx`, no contra estas
+  3 pantallas). Pospuesto a propósito otra vez, sin costo real — no hay nada que re-certificar.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-15: RECONFIRMADO otra vez
+  al retomar. Verificado con `git log -1 -- app/page.tsx app/paywall/page.tsx app/onboarding/page.tsx`:
+  las 3 siguen en el commit `ee5efb8` del 2026-10-20, sin cambios desde esa re-certificación. El
+  hook sigue comparando contra `.tsx` ajenos más recientes (`app/app/progreso/page.tsx`,
+  `app/login/page.tsx`, `components/app/HoyInicio.tsx`) — mismo falso positivo documentado desde
+  2026-10-21/22/26 y 11-01. Pospuesto a propósito, sin costo real: no hay nada que re-certificar en
+  estas 3 pantallas. La sesión de hoy fue solo contenido orgánico/afiliados, no tocó ninguna de
+  las 3.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-10: RECONFIRMADO de nuevo
+  al retomar la sesión (solo revisión de resultados de contenido orgánico, sin tocar código de
+  ninguna de estas 3 pantallas). Mismo falso positivo de siempre, sin cambios desde la nota de
+  2026-11-01. Pospuesto a propósito, sin costo real — no hay nada que re-certificar.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-05: RECONFIRMADO otra vez al
+  retomar (sesión de puro contenido/redes, cero código tocado): `git log -1` sobre `app/page.tsx`,
+  `app/paywall/page.tsx` y `app/onboarding/page.tsx` sigue en el commit `ee5efb8` del 2026-10-20,
+  mismo falso positivo de siempre contra `.tsx` ajenos. Pospuesto a propósito otra vez, sin costo
+  real — no hay nada que re-certificar.
+  Onboarding sigue además con la aprobación directa del dueño documentada arriba, vigente.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-07: RECONFIRMADO otra vez al
+  retomar (sesión de puro contenido/redes, cero código tocado): `git log -1` sobre `app/page.tsx`,
+  `app/paywall/page.tsx` y `app/onboarding/page.tsx` sigue en el mismo commit `ee5efb8` del
+  2026-10-20, mismo falso positivo de siempre contra `.tsx` ajenos (`app/app/progreso/page.tsx`,
+  `app/login/page.tsx`, `components/app/HoyInicio.tsx`). Pospuesto a propósito otra vez, sin costo
+  real — no hay nada que re-certificar. Onboarding sigue además con la aprobación directa del dueño
+  documentada arriba, vigente.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-11: RECONFIRMADO otra vez al
+  retomar (sesión de puro contenido/redes, cero código tocado): `git log -1` sobre `app/page.tsx`,
+  `app/paywall/page.tsx` y `app/onboarding/page.tsx` sigue en el mismo commit `ee5efb8` del
+  2026-10-20, mismo falso positivo de siempre contra `.tsx` ajenos (`app/app/progreso/page.tsx`,
+  `app/login/page.tsx`, `components/app/HoyInicio.tsx`). Pospuesto a propósito otra vez, sin costo
+  real — no hay nada que re-certificar. Onboarding sigue además con la aprobación directa del dueño
+  documentada arriba, vigente.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-12: RECONFIRMADO otra vez al
+  retomar (sesión de puro contenido/redes, cero código tocado): `git log -1` sobre `app/page.tsx`,
+  `app/paywall/page.tsx` y `app/onboarding/page.tsx` sigue en el mismo commit `ee5efb8` del
+  2026-10-20, mismo falso positivo de siempre contra `.tsx` ajenos (`app/app/progreso/page.tsx`,
+  `app/login/page.tsx`, `components/app/HoyInicio.tsx`). Pospuesto a propósito otra vez, sin costo
+  real — no hay nada que re-certificar. Onboarding sigue además con la aprobación directa del dueño
+  documentada arriba, vigente.
 - veredicto:hoy — PULIDO 2026-10-20 (4 rondas de revisor-visual sobre components/app/HoyInicio.tsx
   + MisionSemana.tsx + RachaGlowUp.tsx). Subió de 32/40·16/20 (16-oct) a **35/40 · 19/20 · NO LISTA**:
   craft pasa con holgura, usabilidad se quedó 4 rondas seguidas a 1 solo punto del gate de 36, cada
