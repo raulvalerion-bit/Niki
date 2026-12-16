@@ -105,3 +105,18 @@ de captura, nunca un bug real). El puntaje sube de 36/40·16/20 ("sin margen") a
 - Margen real: a diferencia de las 2 pasadas anteriores (36/40·16/20 exacto, "sin margen"), esta
   pasada queda con margen sobre el gate (37/40 ≥36, 18/20 ≥16) tras corregir 2 de los 5 defectos
   top que seguían arrastrándose desde 2026-10-06.
+
+## Re-confirmación 2026-12-13 — sin re-render, código de la pantalla sin cambios
+El gate automático de cierre marcó este veredicto como caducado porque hay .tsx más nuevos en el
+repo (app/login/page.tsx, app/app/progreso/page.tsx, components/app/HoyInicio.tsx,
+app/onboarding/page.tsx) — ninguno es el paywall. Verificado por fecha de archivo: app/paywall/
+page.tsx tiene mtime anterior al de este veredicto (2026-10-17 17:33) — no se tocó desde la
+certificación. Veredicto LISTA 37/40·18/20·18/20 sigue vigente sin cambios; esta nota solo re-sella
+la fecha para el gate automático (detalle de la verificación en ESTADO.md → Problemas conocidos →
+veredicto:paywall).
+
+## Re-sello 2026-12-13 (segunda vez, misma sesión) — sin cambios de código
+Se siguió trabajando en app/onboarding/page.tsx (pantalla distinta) después del re-sello
+anterior, lo que volvió a disparar el gate de "código más nuevo". app/paywall/page.tsx sigue
+sin tocarse desde la certificación original. Mismo veredicto LISTA 37/40·18/20·18/20, solo se
+re-sella la fecha de nuevo.

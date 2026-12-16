@@ -37,12 +37,25 @@ add_viol() {
 # (landing | onboarding | paywall | pantalla principal) a ≤30 caracteres de una
 # palabra de estado (construid- | verificad- | complet- | lista/o), en cualquier
 # orden, y la línea no contiene "pendiente"/"no iniciad-".
+# Alcance (fix 2026-12-13, mismo que .claude/hooks/pre-stop.sh): solo la entrada
+# VIGENTE de ESTADO.md (la más reciente, antes de la primera "Última actualización
+# anterior") + "## Problemas conocidos" — nunca el historial completo, donde siempre
+# hay algún "LISTA" viejo de alguna pantalla que ya retrocedió.
+alcance_estado_vigente() {
+  awk '
+    BEGIN { enactual = 1; enproblemas = 0 }
+    /^Última actualización anterior/ { enactual = 0 }
+    /^## Problemas conocidos/ { enproblemas = 1; next }
+    /^## / { enproblemas = 0 }
+    (enactual || enproblemas) { print }
+  ' ESTADO.md 2>/dev/null
+}
 gate_veredicto() {
   [ -f "ESTADO.md" ] || return 0
   for PAR in "landing|landing" "onboarding|onboarding" "paywall|paywall" "pantalla principal|pantalla-principal"; do
     NOMBRE="${PAR%%|*}"
     SLUG="${PAR##*|}"
-    LINEA=$(LC_ALL=C grep -iE "(${NOMBRE}).{0,30}(construid|verificad|complet|list[ao])|(construid|verificad|complet|list[ao]).{0,30}(${NOMBRE})" ESTADO.md 2>/dev/null \
+    LINEA=$(alcance_estado_vigente | LC_ALL=C grep -iE "(${NOMBRE}).{0,30}(construid|verificad|complet|list[ao])|(construid|verificad|complet|list[ao]).{0,30}(${NOMBRE})" \
       | LC_ALL=C grep -ivE "pendiente|no iniciad|por construir" | head -1)
     [ -n "$LINEA" ] || continue
 

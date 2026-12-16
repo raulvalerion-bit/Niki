@@ -61,6 +61,8 @@ import {
   Lock,
   Check,
   X,
+  AlertTriangle,
+  MoreHorizontal,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
@@ -87,15 +89,19 @@ const DOLORES: Opcion[] = [
   { valor: 'todo', label: 'No saber cómo mejorar mi imagen', icon: HelpCircle },
 ];
 
-// Q3 — las 6 ocasiones ya validadas en la landing/tour de FICHA-ARTE (pedido
-// explícito del usuario: mantener las 6, iguales al tour aprobado).
+// Q3 — las 6 ocasiones de la landing/tour de FICHA-ARTE siguen existiendo dentro de la app (ver
+// app/app/page.tsx, el selector real de Check). Aquí en el onboarding, el gate de carga
+// cognitiva del SO (≤4 opciones por decisión) bajó esto a las 4 NÚCLEO + una 5ª opción abierta
+// "Otro momento" — defecto reportado por el revisor-visual (6 en una sola pantalla, agravado en
+// viewports cortos), corregido con aprobación explícita del dueño (2026-12-13: eligió esta
+// opción sobre mantener las 6 o dividir en 2 pasos). "Cena formal" y "Vacaciones" siguen
+// disponibles dentro de la app — el onboarding solo captura una PRIMERA preferencia.
 const OCASIONES: Opcion[] = [
   { valor: 'entrevista', label: 'Entrevista de trabajo', icon: Briefcase },
   { valor: 'cita', label: 'Primera cita', icon: Heart },
   { valor: 'negocios', label: 'Reunión de negocios', icon: Handshake },
   { valor: 'amigos', label: 'Salida con amigos', icon: Users },
-  { valor: 'cena', label: 'Cena formal', icon: UtensilsCrossed },
-  { valor: 'vacaciones', label: 'Vacaciones', icon: Palmtree },
+  { valor: 'otro', label: 'Otro momento', icon: MoreHorizontal },
 ];
 
 // Q4 — pledge de compromiso (peldaño 7 de LA ESCALERA, 02B): un tiempo que la
@@ -131,6 +137,7 @@ const EJEMPLO_AJUSTE: Record<string, string> = {
   amigos: 'Tu look se ve cómodo y actual. Unos tenis limpios de color claro lo suben un nivel sin cambiar nada más.',
   cena: 'El corte te queda bien de hombros. Si el pantalón arruga en el tobillo, acórtalo un poco: se verá hecho a tu medida.',
   vacaciones: 'Los colores claros te favorecen con sol. Una camisa ligera abierta sobre la playera se ve más pensada y fresca.',
+  otro: 'Tu estilo ya va bien encaminado. Cuida que la ropa esté bien ajustada y los colores combinen entre sí: eso se nota de inmediato.',
 };
 
 const CLAVE_BORRADOR = 'niki_onboarding_borrador';
@@ -442,6 +449,23 @@ function PantallaApertura({
   textoRetomar: string | null;
   onEmpezarDeNuevo: () => void;
 }) {
+  // "Empezar de nuevo" borra respuestas ya guardadas — es irreversible (regla de UX 8:
+  // confirmación solo para lo irreversible). Antes se ejecutaba de un solo toque; ahora
+  // pide un segundo toque de confirmación con ventana de 4s, sin modal nuevo (defecto
+  // del revisor-visual: faltaba un segundo nivel de deshacer — heurística 3 y 5).
+  const [confirmarNuevo, setConfirmarNuevo] = useState(false);
+  useEffect(() => {
+    if (!confirmarNuevo) return;
+    const t = setTimeout(() => setConfirmarNuevo(false), 4000);
+    return () => clearTimeout(t);
+  }, [confirmarNuevo]);
+  function tocarEmpezarDeNuevo() {
+    if (!confirmarNuevo) {
+      setConfirmarNuevo(true);
+      return;
+    }
+    onEmpezarDeNuevo();
+  }
   return (
     <div className="flex min-h-[85vh] flex-col items-center justify-center pt-8 text-center">
       {/* Letrero de bienvenida: tokens de FICHA-ARTE (degradé Glow Atardecer + acento marrón),
@@ -472,10 +496,14 @@ function PantallaApertura({
       {textoRetomar && (
         <button
           type="button"
-          onClick={onEmpezarDeNuevo}
-          className="mt-2 flex min-h-11 items-center text-[14px] font-semibold text-[var(--text-primary)] underline underline-offset-2"
+          onClick={tocarEmpezarDeNuevo}
+          aria-label={confirmarNuevo ? 'Confirmar: perder tus respuestas guardadas y empezar de nuevo' : 'Empezar de nuevo (perderás tus respuestas guardadas)'}
+          className={`mt-2 flex min-h-11 items-center gap-1 text-[14px] font-semibold underline underline-offset-2 ${
+            confirmarNuevo ? 'text-[var(--accent)]' : 'text-[var(--text-primary)]'
+          }`}
         >
-          Empezar de nuevo
+          {confirmarNuevo && <AlertTriangle size={14} aria-hidden="true" className="shrink-0" />}
+          {confirmarNuevo ? '¿Seguro? Toca otra vez para perder tus respuestas' : 'Empezar de nuevo'}
         </button>
       )}
       <p className="mt-3 text-[12px] text-[var(--text-primary)]">Tus fotos son privadas: solo tú las ves.</p>
@@ -495,6 +523,7 @@ function PantallaPregunta({
   icon: Icono,
   notaAyuda,
   notaEnTarjeta = false,
+  valorInicial = null,
 }: {
   pregunta: string;
   microCopy?: string;
@@ -511,13 +540,26 @@ function PantallaPregunta({
       preguntas de 2 opciones donde el texto plano no basta para llenar el vacío
       (defecto del revisor-visual, 2026-10-16: "tiempo" quedaba con ~220px vacíos). */
   notaEnTarjeta?: boolean;
+  /** Respuesta ya guardada si el usuario vuelve con "atrás": se pinta ya marcada para
+      RECONOCER qué había elegido en vez de obligarlo a RECORDARLO (heurística 6, defecto
+      del revisor-visual de la 5ª pasada: el regreso no mostraba la selección previa). */
+  valorInicial?: string | null;
 }) {
-  const [elegido, setElegido] = useState<string | null>(null);
+  const [elegido, setElegido] = useState<string | null>(valorInicial);
+  // Guard de doble-tap separado de `elegido`: si `elegido` llega precargado (vuelta
+  // con "atrás"), no debe bloquear que el usuario cambie de respuesta.
+  const [transicionando, setTransicionando] = useState(false);
+  // Plegable para notaAyuda en preguntas de grid (columnas=2, ya cargadas de 6 opciones):
+  // en vez de texto siempre visible, que agregaba altura y empujaba contenido fuera de la
+  // zona segura del viewport (defecto real del revisor-visual, 2026-12-13), el usuario lo
+  // abre si quiere leerlo — ayuda contextual sin costo de espacio por defecto.
+  const [notaAbierta, setNotaAbierta] = useState(false);
   const reduce = useReducedMotion();
   const grupoRef = useRef<HTMLDivElement>(null);
 
   function elegir(valor: string) {
-    if (elegido) return; // bloquea doble-tap durante la pausa
+    if (transicionando) return; // bloquea doble-tap durante la pausa
+    setTransicionando(true);
     setElegido(valor);
     setTimeout(() => onElegir(valor), reduce ? 0 : 300);
   }
@@ -589,7 +631,32 @@ function PantallaPregunta({
           <p className="mt-2 text-[14px] leading-[1.5] text-[var(--text-primary)]">{notaAyuda}</p>
         </div>
       )}
-      {notaAyuda && !notaEnTarjeta && (
+      {notaAyuda && !notaEnTarjeta && columnas === 2 && (
+        <div className="mt-6 flex flex-col items-center">
+          <button
+            type="button"
+            onClick={() => setNotaAbierta((v) => !v)}
+            aria-expanded={notaAbierta}
+            className="flex min-h-11 items-center text-[13px] font-semibold text-[var(--text-secondary)] underline underline-offset-2"
+          >
+            {notaAbierta ? 'Ocultar' : '¿Por qué lo preguntamos?'}
+          </button>
+          <AnimatePresence initial={false}>
+            {notaAbierta && (
+              <motion.p
+                initial={{ opacity: 0, height: 0 }}
+                animate={{ opacity: 1, height: 'auto' }}
+                exit={{ opacity: 0, height: 0 }}
+                transition={{ duration: reduce ? 0 : 0.2 }}
+                className="mx-auto max-w-[280px] overflow-hidden pb-[max(16px,env(safe-area-inset-bottom))] text-center text-[13px] leading-[1.5] text-[var(--text-primary)]"
+              >
+                {notaAyuda}
+              </motion.p>
+            )}
+          </AnimatePresence>
+        </div>
+      )}
+      {notaAyuda && !notaEnTarjeta && columnas !== 2 && (
         <p className="mx-auto mt-8 max-w-[280px] text-center text-[13px] leading-[1.5] text-[var(--text-primary)]">
           {notaAyuda}
         </p>
@@ -1003,6 +1070,7 @@ export default function Onboarding() {
               icon={Sparkles}
               opciones={OBJETIVOS}
               notaAyuda="No hay respuesta incorrecta: con esto Niki prioriza qué ajustes mostrarte primero."
+              valorInicial={respuestas.objetivo ?? null}
               onElegir={(v) => {
                 setRespuestas((r) => ({ ...r, objetivo: v }));
                 avanzar();
@@ -1016,6 +1084,7 @@ export default function Onboarding() {
               icon={Search}
               opciones={DOLORES}
               notaAyuda="Tu primer Check se enfoca justo ahí: lo que más te frena, no una lista genérica."
+              valorInicial={respuestas.dolor ?? null}
               onElegir={(v) => {
                 setRespuestas((r) => ({ ...r, dolor: v }));
                 avanzar();
@@ -1050,6 +1119,8 @@ export default function Onboarding() {
               icon={Compass}
               opciones={OCASIONES}
               columnas={2}
+              notaAyuda="Puedes repetir tu Check para otra ocasión después: esto solo define el primero."
+              valorInicial={respuestas.ocasion ?? null}
               onElegir={(v) => {
                 setRespuestas((r) => ({ ...r, ocasion: v }));
                 avanzar();
@@ -1064,6 +1135,7 @@ export default function Onboarding() {
               notaAyuda="La constancia importa más que la duración: por eso elegimos ritmos cortos que sí se pueden cumplir."
               notaEnTarjeta
               opciones={TIEMPOS}
+              valorInicial={respuestas.tiempo ?? null}
               onElegir={(v) => {
                 setRespuestas((r) => ({ ...r, tiempo: v }));
                 avanzar();
@@ -1079,11 +1151,15 @@ export default function Onboarding() {
               texto={`Se acabaron los 20 minutos dudando frente al armario: tu Check para tu ${ocasionLabel.toLowerCase()} ya sabe qué te frena.`}
               ctaLabel="Ver mi Check de Presencia"
               extra={
-                <div className="mt-6 w-full rounded-[var(--radius-card)] bg-[var(--surface)] p-4 text-left shadow-[var(--shadow-1)]">
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[var(--text-secondary)]">
-                    Así te habla Niki · ejemplo
+                // Tratamiento de CITA (borde de acento + cursiva + fondo tintado), distinto
+                // a propósito de la tarjeta informativa plana de reconocimiento1 — para que
+                // las 2 pantallas se reconozcan como diferentes y no como el mismo molde
+                // repetido (heurística 6, defecto reportado por el revisor-visual).
+                <div className="mt-6 w-full rounded-[var(--radius-card)] border-l-4 border-[var(--accent)] bg-[color-mix(in_oklab,var(--accent)_8%,var(--surface))] p-4 text-left shadow-[var(--shadow-1)]">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[var(--accent)]">
+                    Así te habla Niki
                   </p>
-                  <p className="mt-2 text-[14px] leading-[1.5] text-[var(--text-primary)]">
+                  <p className="mt-2 text-[15px] italic leading-[1.5] text-[var(--text-primary)]">
                     “{EJEMPLO_AJUSTE[respuestas.ocasion ?? 'entrevista']}”
                   </p>
                 </div>

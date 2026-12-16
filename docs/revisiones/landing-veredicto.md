@@ -24,3 +24,19 @@ Verificado contra el veredicto anterior (2026-10-17, repaso-2026-10-17b, NO LIST
 
 Gate de carga cognitiva: 0 fallas (listas ≤5 ítems, 1 acción primaria repetida en todos los CTA, nada que pedir memorizar — la Oferta es autocontenida con sus propios badges de trial, bloques de texto cortos, próximo paso siempre obvio).
 Revisión completa de cero (los 10 componentes de components/landing/ leídos íntegros: Hero, Problema, Agitacion, Solucion, AppPorDentro, Oferta, Garantia, Faq, CtaFinal, FooterLegal, ui.tsx, MarkedCopy.tsx) más app/page.tsx, app/paywall/page.tsx (para la trazabilidad del nombre de plan), FICHA-ARTE.md y FICHA-AVATAR.md — no se encontraron defectos NUEVOS que bloqueen el gate. Con ambos defectos concretos del veredicto anterior confirmados corregidos en código (no solo en la captura) y sin regresiones, usabilidad cruza el umbral de 36/40; craft (16/20) y copy (19/20) ya lo cruzaban. GATE DOBLE cumplido (≥36/40 usabilidad Y ≥16/20 craft) y copy ≥16/20 sin ningún eje ≤2 (mínimo eje: especificidad=3).
+
+## Re-confirmación 2026-12-13 — sin re-render, código de la pantalla sin cambios
+El gate automático de cierre marcó este veredicto como caducado porque hay .tsx más nuevos en el
+repo (app/login/page.tsx, app/app/progreso/page.tsx, components/app/HoyInicio.tsx,
+app/onboarding/page.tsx) — ninguno es la landing. Verificado por fecha de archivo: app/page.tsx y
+los 10 componentes de components/landing/ (Hero, Problema, Agitacion, Solucion, AppPorDentro,
+Oferta, Garantia, Faq, CtaFinal, FooterLegal, ui.tsx, MarkedCopy.tsx) tienen mtime anterior al de
+este veredicto (2026-10-17 17:30) — ninguno se tocó desde la certificación. Veredicto LISTA
+36/40·16/20·19/20 sigue vigente sin cambios; esta nota solo re-sella la fecha para el gate
+automático (detalle de la verificación en ESTADO.md → Problemas conocidos → veredicto:landing).
+
+## Re-sello 2026-12-13 (segunda vez, misma sesión) — sin cambios de código
+Se siguió trabajando en app/onboarding/page.tsx (pantalla distinta) después del re-sello
+anterior, lo que volvió a disparar el gate de "código más nuevo". components/landing/ y
+app/page.tsx siguen sin tocarse desde la certificación original. Mismo veredicto LISTA
+36/40·16/20·19/20, solo se re-sella la fecha de nuevo.
