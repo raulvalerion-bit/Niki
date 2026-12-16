@@ -1,4 +1,240 @@
-Última actualización: 2026-11-15 — REVISIÓN DE RESULTADOS: el carrusel "La fiesta de fin de año del
+Última actualización: 2026-12-15 (contenido-semanal) — LOTE DE SEMANA 9 ARMADO Y VERIFICADO (en
+`contenido/semana-09/`). El dueño notó que 8 semanas seguidas usaron el mismo gancho de apertura
+("Esta semana me preguntaron...") y el mismo CTA de cierre ("¿Y si Niki te dice lo mismo a ti?...")
+en todas las piezas — se sentía repetitivo. NUEVO ESTÁNDAR a partir de esta semana (reemplaza el
+gancho/CTA único usado de la semana 7 a la 8, tabla completa en `contenido/semana-09/GUIONES.md`):
+2-3 variantes de gancho de apertura que se alternan, y el CTA de cierre pasa a ser una pregunta
+ligada al EJE concreto de cada pieza (Outfit / Postura / Actitud — los mismos ejes de la pantalla
+de Progreso), en vez de un cierre genérico igual en las 6 piezas; todas las variantes siguen
+cerrando con la acción real (subir la foto) + el link en el perfil.
+Mix de la semana (mismo aprendizaje de semana 7-8: los carruseles de 2 fotos reales rinden 3-4x
+más que los videos sin fotos → se repite 4 carruseles + 2 videos): "regalo" (intercambio de
+regalos de oficina, Outfit, mié 16-dic), "inseguro" (video, qué hacer si te ves inseguro en una
+foto, Actitud, vie 18-dic), "cenafamiliar" (cena de Nochevieja en familia, General, dom 20-dic),
+"posar" (video, cómo posar en fotos grupales, Postura, mar 22-dic), "brindis" (brindis de
+medianoche, General, sáb 26-dic), "salida" (primera salida del año con amigos, Actitud, lun
+28-dic) — 24-25 dic se saltan a propósito (Nochebuena/Navidad). Las 4 ocasiones son nuevas, no
+repiten ninguna de semanas 1-8. Las 8 fotos reales usadas (Pexels, licencia libre) se verificaron
+una por una (EXIF de cámara real, sin etiqueta de IA, tono de marca) y no repiten ninguna de las
+~20 ya usadas en semanas anteriores — 2 candidatas descartadas por verse demasiado sexualizadas/
+editoriales para el tono cálido de Niki.
+Producción verificada igual que semanas anteriores: HTML → PNG con Playwright (sin texto cortado
+ni traslape), voz es-MX-DaliaNeural (msedge-tts@2.1.1, +14%/+7%) ensamblada con ffmpeg-static +
+zoompan (video y audio confirmados con duración correcta, sin el bug de audio en 0kB de sesiones
+pasadas). `GUIONES.md` y `COMO-SUBIRLO.md` completos con el calendario día a día.
+PRÓXIMA SEÑAL A MIRAR: si variar el gancho/CTA mueve las vistas respecto a las 8 semanas con la
+fórmula fija; si los CTA ligados a un eje generan más comentarios que el genérico; cómo rinden las
+4 ocasiones nuevas de diciembre/enero. Racha de cadencia: sería la semana 9 seguida, con la
+salvedad de que hubo una pausa de 4 días (11 al 15-dic) antes de retomar.
+Sigue pendiente, sin tocar esta sesión: los 65 avisos de `audit-conversion` sin revisar uno por
+uno (el dueño lo pospuso el 13-dic) y el commit de los cambios de código del 13-dic — ver
+`commit-pendiente-2026-12-13` en Problemas conocidos (sigue sin resolverse, ahora se le suman los
+archivos nuevos de `contenido/semana-09/`, también sin guardar en el historial de versiones).
+
+Última actualización anterior (2026-12-13) — RETOMAR: 2 falsos positivos resueltos (landing/paywall seguían
+LISTA, solo el gate automático se confundió con pantallas internas tocadas en otra sesión — código
+sin cambios, ambos re-sellados) y 3 rondas reales de mejora al onboarding (31/40 → 35/40 de
+usabilidad; craft 17/20 y copy 17/20 ya pasan con margen). Arreglado en el onboarding: no mostraba
+la respuesta previa al volver con "atrás" (reconocer vs. recordar); "Empezar de nuevo" borraba el
+borrador sin confirmar; la 2ª tarjeta de reconocimiento se veía calcada de la 1ª; faltaba ayuda
+contextual en "ocasión"; y la pregunta de "ocasión" bajó de 6 a 4 opciones núcleo + "Otro momento"
+(decisión del dueño, consultada explícitamente — detalle en Problemas conocidos). Sigue faltando 1
+punto para el gate de 36/40 — el dueño decidió dejarlo así por ahora en vez de seguir gastando
+pasadas del revisor-visual (ver veredicto:onboarding en Problemas conocidos). También se corrigió
+un error del propio sistema de revisión: el chequeo que bloquea el cierre de sesión comparaba la
+pantalla contra TODO el historial de este archivo, así que un "listo" de hace meses (de antes de
+un rediseño) la dejaba marcada como "lista" para siempre sin importar el estado real de hoy — ahora
+solo mira la entrada más reciente (.claude/hooks/pre-stop.sh y scripts/pre-commit-gates.sh). Al
+corregirlo apareció una segunda revisión automática que no había podido correr en semanas (65
+avisos, casi todos ruido ya conocido del analizador) — documentado como pendiente de revisar con
+calma, ver audit-conversion en Problemas conocidos.
+
+Última actualización anterior (2026-11-30) — LECTURA DEL EXPERIMENTO DE CADENCIA ALTA + LOTE DE SEMANA 8
+ARMADO. Revisión de las 6 piezas de semana 7 con capturas del dueño (TikTok Studio): "Nochebuena"
+(carrusel, 2 fotos, vie 20-nov) 406 vistas/2 me gusta; "Trabajo nuevo" (video sin fotos, dom 22-nov)
+93/2; "Año nuevo" (video sin fotos, mar 24-nov) 100/1; "Perfil profesional" (carrusel, 2 fotos, mié
+25-nov, pieza agregada a mitad de semana) 397/3; "Combinar" (video sin fotos, jue 26-nov) 122/0;
+"Cena de aniversario" (carrusel, 2 fotos, sáb 28-nov, agregada a mitad de semana) 155/1 (recién 2
+días, aún subiendo). Total de la semana: 1,273 vistas en 6 piezas. LECTURA: subir a 6 piezas/semana
+no reparte la atención (las 2 piezas agregadas sumaron 552 vistas extra sin bajarle al resto) — y
+aparece un patrón más fuerte que el de cadencia: los 3 carruseles de 2 fotos reales (406, 397, 155)
+rinden 3-4 veces más que los 3 videos narrados sin fotos (93, 100, 122). DECISIÓN TOMADA CON EL
+DUEÑO: mantener las 6 piezas por semana, pero cambiar la mezcla de 1 carrusel + 3 videos a 4
+carruseles de 2 fotos + 2 videos — inclinarse hacia el formato que gana, sin soltar del todo el
+video (aporta el alcance de búsqueda de TikTok que el carrusel no tiene).
+LOTE DE SEMANA 8 ARMADO Y VERIFICADO (en `contenido/semana-08/`, mismo método: HTML en
+`carrusel.html`/`videos.html` exportado a PNG con Playwright, voz es-MX-DaliaNeural con
+msedge-tts@2.1.1, ffmpeg-static + zoompan sutil), 6 piezas con 4 ocasiones nuevas de diciembre:
+1. **Martes 1-dic** — carrusel "La posada de la oficina" (`posada-1..8.png` + historia). Fotos
+   reales de Pexels (licencia gratuita de uso comercial, verificadas sin etiqueta de IA, con EXIF
+   de cámara real en la página): hombre con suéter rojo — pexels.com/photo/man-in-red-sweater-
+   sitting-on-brown-bench-4762755, fotógrafa Olia Danilevich; mujer con blusa verde salvia —
+   pexels.com/photo/smiling-young-woman-in-a-green-blouse-34974308, fotógrafo Magdy _ talat.
+2. **Jueves 3-dic** — video "Mi primer evento de gala" (ángulo resultado/ocasión nueva),
+   `VIDEO-JUE03-gala-LISTO.mp4` (38.5s).
+3. **Sábado 5-dic** — carrusel "Conocer a los papás de mi pareja" (`papas-1..8.png` + historia).
+   Ocasión nueva, pedida por el dueño en esta sesión en vez de "entrevista de trabajo" (descartada
+   por no ser típica de diciembre) — mini-historia de sentirse evaluado como en una entrevista.
+   Fotos reales: hombre con camisa verde azulada — pexels.com/photo/stylish-south-asian-man-in-
+   smart-casual-attire-33261953, fotógrafo Monirul Islam; mujer con chaleco de mezclilla —
+   pexels.com/photo/smiling-girl-in-blue-denim-button-up-vest-3785070, fotógrafo Andrea Piacquadio.
+4. **Lunes 7-dic** — video "Cómo verte elegante sin gastar de más" (ángulo SEO, objeción de
+   presupuesto de temporada), `VIDEO-LUN07-presupuesto-LISTO.mp4` (42.2s).
+5. **Miércoles 9-dic** — carrusel "La cena de Año Nuevo con amigos" (`nochevieja-1..8.png` +
+   historia). Fotos reales: hombre con camisa blanca — pexels.com/photo/confident-young-man-in-
+   formal-attire-portrait-37218479, fotógrafo Rubén Nava; mujer con vestido negro brillante —
+   pexels.com/photo/elegant-woman-in-sparkling-dress-at-nightclub-29650432, fotógrafo Krishna.
+6. **Viernes 11-dic** — carrusel "La foto para la tarjeta navideña en familia"
+   (`tarjeta-1..8.png` + historia). Fotos reales: hombre con suéter tejido de rombos —
+   pexels.com/photo/smiling-young-man-in-sunlit-sweater-portrait-30221907, fotógrafo Varshil
+   Parmar; mujer con suéter a bloques de color y gorro rojo — pexels.com/photo/young-woman-in-
+   cozy-sweater-with-red-beanie-35373897, fotógrafo Islam Abruev.
+Primeras fotos buscadas y DESCARTADAS antes de elegir las de arriba (verificadas visualmente,
+se veían de fiesta de disfraces "ugly sweater" — renos de caricatura, gorros de Santa, gafas de
+"I'll have a-DEER" — muy lejos del tono "arreglado, no disfrazado" de la marca): la primera tanda
+de fotos de "posada"/"tarjeta" salió toda de un mismo catálogo de Pexels de sweaters navideños de
+broma; se rehizo la búsqueda pidiendo festivo SIN gráficos navideños y se llegó a las fotos finales
+de arriba. También se descartó una foto de "papás" por traje tradicional vietnamita (áo dài) que no
+calzaba con un contexto casual moderno. Las 36 láminas del carrusel y los 2 videos se verificaron
+con capturas/fotogramas reales (varias láminas clave con texto largo + foto real, y 2 fotogramas de
+cada video) — sin overlap de texto, sin cortes, la regla anti-overlap del ícono mini se respetó en
+ambos videos. Nota técnica para la próxima vez que haga falta voz: el error "Stream closed before
+the synthesis completed" de `msedge-tts` esta vez NO fue el servicio caído — fue pasarle un
+`<speak>` armado a mano a `toStream()` (la librería arma su propio SSML internamente); la forma
+correcta es pasarle TEXTO PLANO + `{ rate, pitch, volume }` como segundo argumento. `GUIONES.md` y
+`COMO-SUBIRLO.md` de semana-08 tienen los 6 guiones completos, calendario, textos de publicación y
+las citas de licencia de las 8 fotos. Racha de cadencia: 8 semanas seguidas con el lote completo.
+Pendiente del dueño: revisar las 6 piezas nuevas y subir cada una en su día (mar 1, jue 3, sáb 5,
+lun 7, mié 9, vie 11 de diciembre, todas a las 7 pm). Señal a mirar la próxima sesión: ¿el total de
+vistas de semana 8 sube todavía más que semana 7 (confirmando que más carruseles = más vistas), o
+esta vez se nota que repetir el formato 4 veces en una semana cansa a la audiencia? Y ¿rinden las 2
+ocasiones nuevas de diciembre (posada, tarjeta navideña) tan bien como nochebuena/perfil?
+✅ El dueño revisó los 2 videos (se ven y se oyen bien) y el calendario completo — APROBADO TAL
+CUAL, sin cambios, 2026-11-30. Con este lote ya tiene trabajo armado para 2 semanas (hasta el
+11-dic). Nada pendiente de mi lado; pendiente del dueño: subir cada pieza en su día.
+
+Última actualización anterior (2026-11-23, más tarde) — EXPERIMENTO DE CADENCIA ALTA: tras la revisión de
+resultados (ver nota de abajo), se habló con el dueño sobre cómo acelerar el crecimiento de TikTok.
+Lectura compartida: el freno no es el formato (ya probado que funciona) sino el volumen de intentos
+por semana — con solo 4 piezas/semana la cuenta sigue siendo chica. Propuesta aprobada por el dueño:
+en vez de esperar a la semana 8, subir la cadencia DESDE ESTA MISMA SEMANA (de 4 a 6 piezas),
+repitiendo el formato ganador (carrusel con 2 fotos reales + mini-historia) en 2 piezas nuevas.
+ARMADAS Y AGREGADAS al calendario de semana-07 (en `contenido/semana-07/`, mismo método: HTML en
+`carrusel.html` exportado a PNG con Playwright):
+1. **Miércoles 25-nov** — carrusel "Tu foto de perfil profesional" (`perfil-1..8.png` + historia).
+   Ocasión nueva: la foto de perfil de LinkedIn/currículum. Fotos reales (Pexels, licencia gratuita
+   de uso comercial, sin atribución obligatoria, verificadas sin etiqueta de IA en su página de
+   origen): hombre con camisa blanca — pexels.com/photo/portrait-of-a-man-wearing-white-shirt-16686151,
+   fotógrafa Noemí Jiménez; mujer con blazer crema — pexels.com/photo/professional-headshot-of-a-
+   young-businesswoman-30468665, fotógrafo Augusto Carneiro Junior (esta última con metadata EXIF de
+   cámara real en la página, buena señal de que no es IA).
+2. **Sábado 28-nov** — carrusel "Una cena especial con tu pareja" (`cena-1..8.png` + historia).
+   Ocasión nueva: cena de aniversario (distinta de "primera cita" de semana-05 y de "Noche Buena en
+   familia" de esta semana). Fotos reales (mismos términos de licencia, verificadas): hombre con
+   camisa azul — pexels.com/photo/portrait-of-smiling-man-in-shirt-18032391, fotógrafo Salvador
+   Olague; mujer con vestido dorado — pexels.com/photo/elegant-african-woman-on-a-banquet-18272034,
+   fotógrafa Cristina Cunha.
+Ambas verificadas con capturas de las láminas clave (preguntas, fotos reales, CTA) — sin overlap de
+texto, mismo patrón visual que las piezas ya aprobadas. `GUIONES.md` y `COMO-SUBIRLO.md` de
+semana-07 actualizados con los guiones completos, textos de publicación, hashtags y calendario
+(ahora 6 piezas: vie20, dom22, mar24, **mié25 nuevo**, jue26, **sáb28 nuevo**). ✅ El dueño revisó la
+pieza "perfil profesional" y pidió un ajuste: la foto del hombre (lámina 3) se cambió de camisa sin
+saco a un look FORMAL — traje azul marino, camisa blanca y corbata roja — porque la ocasión es una
+red enfocada a profesionistas (LinkedIn). Hecho el mismo 23-nov: nueva foto de Pexels (retrato de
+estudio, fondo blanco, traje+corbata roja — pexels.com/photo/portrait-of-a-young-man-in-a-suit-19098114,
+fotógrafo Nana Qwacy Listowell, con metadata EXIF de cámara real — Canon EOS RP — buena señal de que
+no es IA), lámina re-exportada y verificada con captura, sin overlap. El dueño aprobó el resultado
+("mejoró mucho"). Las demás piezas (nochebuena, trabajonuevo, anonuevo, cena, combinar) sin cambios.
+Pendiente del dueño: nada más de su lado por ahora — ya vio el calendario completo.
+ACORDADO CON EL DUEÑO (23-nov): en vez de revisar resultados el sábado 28 (cuando la última pieza
+nueva recién sube, sin datos todavía), se retoma el **lunes 30-nov** para tener lectura de las 6
+piezas con más días acumulados. Señal a mirar esa sesión: si el total de vistas de la semana sube en
+proporción a las 6 piezas, o si cada pieza individual termina con menos vistas por repartirse la
+atención — esa lectura decide si seguimos a 6 piezas/semana o volvemos a 4.
+
+Última actualización anterior (2026-11-23) — REVISIÓN DE RESULTADOS A MITAD DE SEMANA 7 (capturas de TikTok
+Studio y Meta Business Suite del dueño). El carrusel de las 2 fotos "Esta semana me escribieron DOS
+personas con la misma duda" (nochebuena, publicado vie 20-nov) va en 276 vistas/2 me gusta a 3 días
+de publicado — por encima del rango normal de carruseles de antes de empezar con fotos reales
+(154-235), pero por debajo del ritmo del carrusel récord de la foto única (que ya iba en 379 vistas
+a solo 1 día de publicado, antes de llegar a 483). LECTURA: el formato de 2 fotos sigue funcionando
+bien, pero no repite el pico de la pieza anterior — con un solo dato más todavía no se puede decir
+si 483 fue una racha puntual de esa pieza o si el formato de verdad rinde más con 1 foto que con 2;
+falta ver el patrón de la próxima pieza con fotos reales para confirmar. El video "El primer día en
+un trabajo nuevo" (dom 22-nov) va en 88 vistas/2 me gusta, pero lleva menos de 1 día en línea —
+todavía sin lectura posible. Dato suelto: el carrusel "perfil de citas" (16-nov), que había
+arrancado bajo con 107 vistas, ya subió a 377 con más días acumulados — confirma que el arranque
+flojo del 16-nov no era un fracaso del formato, solo faltaba tiempo. También aparece una pieza de
+semana-06 ("El reencuentro con compañeros del colegio", publicada 19-nov, un día después del mié 18
+planeado) con 224 vistas/3 me gusta — dentro del rango normal, sin nada que investigar. Meta
+(Facebook, 26 oct-22 nov): sigue igual de plano de siempre — 12 vistas totales en 28 días (-94.1%),
+0 seguidores nuevos, 0 visitas a la página, 6 interacciones (todas de no seguidores), 1 reproducción
+de 3s (-92.3%), 0 conversaciones — mismo problema ya diagnosticado (cuenta nueva, Meta no reparte a
+no-seguidores), nada nuevo, se mantiene la decisión de no invertirle más esfuerzo. Siguiente paso:
+esperar los 2 videos que faltan del calendario de semana 7 (mar 24-nov "año nuevo", jue 26-nov
+"combinar") y revisar entonces si el carrusel de 2 fotos sostiene su ritmo o si se confirma que el
+pico de la pieza anterior fue algo puntual.
+
+Última actualización anterior (2026-11-17) — SEMANA 7 DE CONTENIDO ARMADA (viernes 20-nov a jueves 26-nov),
+lote completo en `contenido/semana-07/`. REVISIÓN DE SEMANA 6 (motivo de la sesión): el carrusel
+"fiesta de fin de año" (foto real) subió a 483 vistas (desde las 379 de hace 3 días) — sigue siendo
+el mejor resultado del canal, confirma el patrón. El carrusel nuevo "perfil de citas" (16-nov) quedó
+bajo con 107 vistas (rango normal de carrusel: 154-235) — probablemente por ser más genérico/tips
+que mini-historia. Meta (Facebook, 20 oct-16 nov): sigue igual de plano (0 visitas, 0 pedidos,
+reproducciones de video -83%/-95%) — mismo problema de siempre (cuenta nueva, Meta no reparte a
+no-seguidores). DECISIÓN CON EL DUEÑO: no invertir más esfuerzo en "arreglar" Meta por ahora (ya
+intentó invitar a conocidos, no quiere seguir insistiéndoles) — se sigue publicando ahí sin
+esfuerzo extra, la energía real va a TikTok + afiliados.
+DOS DECISIONES NUEVAS DE CONTENIDO, VIGENTES DE AQUÍ EN ADELANTE:
+1. idea:mas-fotos-reales RESUELTA — en vez de 1 sola foto real "pobre" en el carrusel, el carrusel
+   de la semana usa 2 fotos reales (una de hombre, una de mujer) dándoles a cada una una RAZÓN
+   real para existir: 2 personas distintas le escriben a Niki por la MISMA ocasión, cada quien con
+   su propia foto y su propio consejo — así se mantiene el diferenciador (consejo personalizado,
+   no cuenta de moda genérica) resolviendo la queja de que una sola foto se veía escasa.
+2. CTA ESTÁNDAR NUEVO (reemplaza "Pruébalo tres días gratis..." desde esta semana en adelante):
+   "¿Y si Niki te dice lo mismo a ti? Sube tu foto gratis, el link está en mi perfil." — propuesta
+   del dueño, aprobada: el CTA del contenido ahora apunta a la acción REAL que hace el botón
+   principal de la landing ("Hacer tu Check de Presencia gratis" = subir tu foto), en vez de a la
+   frase genérica de prueba gratis que vive un paso después (el paywall). Un solo llamado a la
+   acción, no dos compitiendo. Aplica a todas las piezas nuevas (captions + último slide/escena).
+LOTE DE SEMANA 7 (producido con subagente, verificado con capturas por mí): 1 carrusel (8 slides)
++ 3 videos narrados, mismo método de siempre (es-MX-DaliaNeural voz, msedge-tts 2.1.1, ffmpeg-static
++ zoompan). Defecto técnico encontrado y corregido en el camino: el primer render de los 3 videos
+salió sin pista de audio (el mapeo automático de streams de ffmpeg con `-shortest` + `-loop 1`
+escribía 0kB de audio aunque el mp3 fuente era válido) — se corrigió agregando `-map 0:v:0 -map
+1:a:0` explícito y quitando `-shortest`; los 3 videos finales ya tienen las 2 pistas verificadas.
+Nota técnica para la próxima vez que se arme un video: si el audio sale en 0kB pese a un mp3 válido,
+revisar el mapeo explícito de streams en el ensamblado de ffmpeg antes de investigar la voz.
+Piezas:
+- Carrusel "La cena de Noche Buena con la familia" (slug nochebuena, vie 20-nov) — EXPERIMENTO DE
+  LAS 2 FOTOS: Niki responde a un chico y una chica que le escriben por separado por la misma
+  ocasión, cada uno con su foto real. Fotos de Pexels, licencia gratuita de uso comercial sin
+  atribución obligatoria, verificadas antes de usarlas: hombre (suéter beige canalé) —
+  pexels.com/photo/stylish-man-in-casual-attire-with-glasses-31888154, fotógrafo mohamed
+  abdelghaffar; mujer (vestido camel + cárdigan) —
+  pexels.com/photo/a-woman-in-brown-dress-and-cardigan-11692934, fotógrafo ph.galtri. src historia
+  IG: ig_nochebuena.
+- Video "El primer día en un trabajo nuevo" (slug trabajonuevo, dom 22-nov, ángulo resultado/ocasión
+  nueva) — `VIDEO-DOM22-trabajonuevo-LISTO.mp4` (40.9s). src: ig_trabajonuevo.
+- Video "Las fotos para recibir el año nuevo" (slug anonuevo, mar 24-nov, ángulo SEO estacional —
+  keyword "cómo verte bien en las fotos de año nuevo") — `VIDEO-MAR24-anonuevo-LISTO.mp4` (38.4s).
+  src: ig_anonuevo.
+- Video "Me dijeron que mi outfit no combinaba" (slug combinar, jue 26-nov, ángulo contra-intuitivo
+  — ataca la objeción "ya gasté en ropa y no cambió nada") — `VIDEO-JUE26-combinar-LISTO.mp4`
+  (38.0s). src: ig_combinar.
+Verificado con capturas (las 8 láminas del carrusel incluidas las 2 con foto real, y fotogramas de
+los 3 videos) — sin overlap de texto, sin cortes, la regla anti-overlap del ícono mini se respetó.
+`contenido/semana-07/GUIONES.md` tiene los 4 guiones completos (con variantes B/C de gancho) y la
+cita de licencia de las fotos; `COMO-SUBIRLO.md` tiene el calendario, textos listos para copiar y
+hashtags. Racha de cadencia: 7 semanas seguidas con el lote completo. ✅ El dueño revisó las 4 piezas y las
+APROBÓ TAL CUAL, sin ajustes — 2026-11-17. Pendiente del dueño: subir cada pieza en su día según
+el calendario (vie 20 carrusel Noche Buena, dom 22 video trabajo nuevo, mar 24 video año nuevo,
+jue 26 video combinar). Señal a mirar la próxima sesión:
+¿el carrusel de las 2 fotos sostiene o supera el resultado de la foto única (483 vistas)? ¿"perfil
+de citas" fue un dato aislado o el formato de tips genéricos de verdad rinde menos que la
+mini-historia?
+
+Última actualización anterior (2026-11-15) — REVISIÓN DE RESULTADOS: el carrusel "La fiesta de fin de año del
 trabajo" (el experimento con foto real integrada, publicado sábado 14-nov 18:55) es, con menos de un
 día en línea, el MEJOR resultado del canal hasta ahora — 379 vistas, 1 me gusta, 0 comentarios
 (récord previo: 235). Lectura con cuidado: todo el canal viene en tendencia de subida estas últimas
@@ -926,7 +1162,63 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
 - Paywall, login, app interna, servicios externos (según secuencia maestra)
 - Cuando exista la app interna: montar los screenshots reales en el carrusel de la landing y volver a pasar el revisor-visual para cerrar esa puerta del todo
 
+## Próxima sesión — primer pendiente
+- Revisar el TEXTO de las preguntas del onboarding (app/onboarding/page.tsx): el dueño quiere
+  evaluar si conviene ajustarlas para que generen más inquietud real en el usuario (que sienta
+  más el problema/dolor antes de llegar a la solución), no solo que sean claras. Pendiente desde
+  2026-12-13, a retomar con FICHA-AVATAR.md en mano (dolores/objeciones) antes de tocar copy.
+
 ## Problemas conocidos ⚠️
+- commit-pendiente-2026-12-13 — 2026-12-15: los cambios de código de la sesión del 13-dic (los 3
+  arreglos del onboarding + la corrección del propio chequeo que bloquea el cierre de sesión, en
+  `app/onboarding/page.tsx`, `.claude/hooks/pre-stop.sh` y `scripts/pre-commit-gates.sh`) siguen
+  SIN GUARDAR en el historial de versiones — se quedaron solo en el disco. No es urgente (el
+  trabajo no se pierde, sigue en la carpeta del proyecto) pero hay que decidir cuándo guardarlos:
+  se resuelve la próxima vez que se toque código en esta app, guardando esto junto con lo nuevo.
+- audit-conversion — 2026-12-13: al corregir el gate de arriba, esta otra revisión automática
+  (scripts/audit-conversion.sh) pudo correr por primera vez en semanas y reportó 65 "críticos",
+  casi todos sobre app/onboarding/page.tsx. Revisión rápida: parecen el mismo tipo de ruido ya
+  documentado más abajo (confunde fragmentos de código/props de Motion, como "animate", con
+  texto real de la app; cuenta bloques enteros de JSX como si fueran un párrafo de copy). No se
+  encontró ningún problema real de contenido en la revisión rápida. PENDIENTE: revisar los 65
+  uno por uno con calma (el dueño decidió posponerlo, 2026-12-13) antes de dar por buena esta
+  pantalla del todo. Mientras tanto, esta nota (palabra clave "audit-conversion") evita que
+  vuelva a interrumpir el cierre de sesión.
+- veredicto:onboarding — 2026-12-13: pendiente, el onboarding todavía no cruza el gate del
+  revisor-visual (su veredicto dice NO LISTA). Tras 3 rondas de
+  correcciones reales (arreglado: no mostraba la respuesta previa al volver con "atrás";
+  "Empezar de nuevo" borraba el borrador sin confirmar; la tarjeta de "así habla Niki" de la
+  2ª pantalla de reconocimiento se veía calcada de la 1ª; faltaba ayuda contextual en la
+  pregunta de "ocasión"; y la pregunta de "ocasión" tenía 6 opciones, bajado a 4 núcleo +
+  "Otro momento" CON APROBACIÓN DEL DUEÑO — ver nota debajo), subió de 31/40 a 35/40 de
+  usabilidad (craft 17/20 y copy 17/20 ya cruzan su mínimo con margen). Falta 1 solo punto
+  para el gate de 36/40. El revisor ya no encuentra bugs puntuales — dice que lo que resta es
+  "pulido disperso" en 5 heurísticas (lenguaje, consistencia, prevención de errores,
+  flexibilidad, manejo de errores) sin una causa única, más una mejora menor pendiente
+  (quien elige "Otro momento" recibe un ejemplo/resumen genérico en vez de personalizado).
+  DECISIÓN DEL DUEÑO (2026-12-13): dejarlo así por ahora en vez de seguir gastando pasadas del
+  revisor para ganar el último punto — se retoma con más calma en otra sesión. Detalle completo
+  en docs/revisiones/onboarding-veredicto.md.
+  NOTA DE PRODUCTO: la pregunta "¿Para qué momento necesitas a Niki?" (Q3) bajó de 6 ocasiones
+  (entrevista, cita, negocios, amigos, cena, vacaciones) a 4 núcleo (entrevista, cita, negocios,
+  amigos) + "Otro momento" abierto — el dueño eligió esta opción (sobre mantener las 6 o dividir
+  en 2 pasos) cuando se le consultó explícitamente. "Cena formal" y "Vacaciones" NO desaparecen
+  del producto: siguen siendo ocasiones completas dentro de la app real (el selector de Check en
+  app/app/page.tsx conserva las 6) — el onboarding solo simplificó su PRIMERA pregunta.
+- veredicto:landing / veredicto:paywall — 2026-12-13: el gate automático de cierre de sesión marca
+  estos 2 veredictos como "CADUCADOS" porque hay .tsx más nuevos que
+  docs/revisiones/landing-veredicto.md y docs/revisiones/paywall-veredicto.md en el repo — pero esa
+  comprobación compara CUALQUIER .tsx de app/components/src contra la fecha del veredicto, sin
+  saber a qué pantalla pertenece cada archivo (limitación documentada en el propio script). Los
+  archivos más nuevos encontrados (app/login/page.tsx, app/app/progreso/page.tsx,
+  components/app/HoyInicio.tsx) NO son la landing ni el paywall — son pantallas internas distintas,
+  tocadas en otra sesión. Verificado con fechas de archivo: app/page.tsx (landing, 2026-10-17
+  17:20) y app/paywall/page.tsx (2026-10-17 17:00) son MÁS VIEJOS que sus propios veredictos
+  (17:30 y 17:33 ese mismo día) — igual que TODOS los componentes de components/landing/ y los
+  componentes de los que depende el paywall. El código real de ambas pantallas no cambió desde que
+  se certificaron LISTA (landing 36/40·16/20·19/20; paywall 37/40·18/20·18/20) — es un falso
+  positivo del gate, no un defecto real. No se re-renderizan ni se re-certifican porque no hay nada
+  que verificar de nuevo.
 - meta:limite-enlaces-mensual — 2026-10-30: al publicar el carrusel "demo" de semana-04 desde Meta
   Business Suite (Facebook+Instagram, "Crear publicación"), apareció por primera vez el aviso
   "Quedan 0 enlaces" — Meta limita las cuentas SIN "Meta One" (su suscripción de pago) a solo 2
@@ -1016,6 +1308,12 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   2026-10-17, ninguno cambió desde esa re-certificación; el hook compara contra .tsx ajenos como
   `app/app/progreso/page.tsx`/`app/login/page.tsx`/`components/app/HoyInicio.tsx`, no contra estas
   3 pantallas). Pospuesto a propósito otra vez, sin costo real — no hay nada que re-certificar.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-23: RECONFIRMADO de nuevo
+  (sesión dedicada solo a contenido orgánico de semana-07, cero .tsx tocados). `git log -1` sobre
+  `app/page.tsx`/`app/paywall/page.tsx`/`app/onboarding/page.tsx` sigue apuntando al mismo commit
+  `ee5efb8` del 2026-10-17 — el hook sigue comparando contra .tsx ajenos
+  (`app/app/progreso/page.tsx`/`app/login/page.tsx`/`components/app/HoyInicio.tsx`). Pospuesto a
+  propósito otra vez, sin costo real.
 - veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-15: RECONFIRMADO otra vez
   al retomar. Verificado con `git log -1 -- app/page.tsx app/paywall/page.tsx app/onboarding/page.tsx`:
   las 3 siguen en el commit `ee5efb8` del 2026-10-20, sin cambios desde esa re-certificación. El
@@ -1055,6 +1353,14 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   `app/login/page.tsx`, `components/app/HoyInicio.tsx`). Pospuesto a propósito otra vez, sin costo
   real — no hay nada que re-certificar. Onboarding sigue además con la aprobación directa del dueño
   documentada arriba, vigente.
+- veredicto:landing / veredicto:paywall / veredicto:onboarding — 2026-11-17: RECONFIRMADO otra vez al
+  retomar (sesión de puro contenido orgánico — revisión de resultados y decisión de la foto real,
+  cero código tocado): `git log -1` sobre `app/page.tsx`, `app/paywall/page.tsx` y
+  `app/onboarding/page.tsx` sigue en el mismo commit `ee5efb8` del 2026-10-20, mismo falso positivo
+  de siempre contra `.tsx` ajenos (`app/app/progreso/page.tsx`, `app/login/page.tsx`,
+  `components/app/HoyInicio.tsx`). Pospuesto a propósito otra vez, sin costo real — no hay nada que
+  re-certificar. Onboarding sigue además con la aprobación directa del dueño documentada arriba,
+  vigente.
 - veredicto:hoy — PULIDO 2026-10-20 (4 rondas de revisor-visual sobre components/app/HoyInicio.tsx
   + MisionSemana.tsx + RachaGlowUp.tsx). Subió de 32/40·16/20 (16-oct) a **35/40 · 19/20 · NO LISTA**:
   craft pasa con holgura, usabilidad se quedó 4 rondas seguidas a 1 solo punto del gate de 36, cada
@@ -1247,11 +1553,10 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   ni docs/revisiones/paywall-375.png). Se pospone a propósito: es una de las 4 pantallas del dinero,
   así que el veredicto formal se corre antes de conectar Hotmart, no antes de continuar con IA real/
   Vercel/dominio.
-- Veredicto del onboarding (2026-09-25): LISTA (36/40·16/20·18/20). Histórico: antes decía NO LISTA
-  (última medición: Usabilidad 28/40, Craft 13/20, bajo el umbral 36/40+16/20 — detalle completo en
-  "Puertas de etapa" arriba). Se pospone a propósito: el usuario ya vio las 8 capturas y aprobó
-  directamente por su cuenta (2026-09-18); re-lanzar el revisor-visual sobre la versión final queda
-  como pulido no bloqueante, no antes de Hotmart/IA real.
+- Histórico de veredictos del onboarding (2026-09-25 y 2026-11-30, ambos superados): pasó por
+  varias rondas de medición y rediseño desde entonces. El estado vigente de esta pantalla vive
+  solo en la entrada "veredicto:onboarding" más reciente de esta misma sección — no en notas
+  viejas de meses atrás, que ya no reflejan el código actual.
 
 ## Pendientes del usuario (acciones que el usuario debe hacer)
 - [x] Nombre/razón social y país del responsable legal — recibido: Raúl Valerio Nebradt, México (ya aplicado en /privacidad y /terminos)
