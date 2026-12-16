@@ -1169,21 +1169,15 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   2026-12-13, a retomar con FICHA-AVATAR.md en mano (dolores/objeciones) antes de tocar copy.
 
 ## Problemas conocidos ⚠️
-- commit-pendiente-2026-12-13 — 2026-12-15: los cambios de código de la sesión del 13-dic (los 3
-  arreglos del onboarding + la corrección del propio chequeo que bloquea el cierre de sesión, en
-  `app/onboarding/page.tsx`, `.claude/hooks/pre-stop.sh` y `scripts/pre-commit-gates.sh`) siguen
-  SIN GUARDAR en el historial de versiones — se quedaron solo en el disco. No es urgente (el
-  trabajo no se pierde, sigue en la carpeta del proyecto) pero hay que decidir cuándo guardarlos:
-  se resuelve la próxima vez que se toque código en esta app, guardando esto junto con lo nuevo.
 - audit-conversion — 2026-12-13: al corregir el gate de arriba, esta otra revisión automática
   (scripts/audit-conversion.sh) pudo correr por primera vez en semanas y reportó 65 "críticos",
   casi todos sobre app/onboarding/page.tsx. Revisión rápida: parecen el mismo tipo de ruido ya
   documentado más abajo (confunde fragmentos de código/props de Motion, como "animate", con
   texto real de la app; cuenta bloques enteros de JSX como si fueran un párrafo de copy). No se
   encontró ningún problema real de contenido en la revisión rápida. PENDIENTE: revisar los 65
-  uno por uno con calma (el dueño decidió posponerlo, 2026-12-13) antes de dar por buena esta
-  pantalla del todo. Mientras tanto, esta nota (palabra clave "audit-conversion") evita que
-  vuelva a interrumpir el cierre de sesión.
+  uno por uno con calma — el dueño lo pospuso el 13-dic, acordado retomarlo el jueves 17 o
+  viernes 18-dic. Mientras tanto, esta nota (palabra clave "audit-conversion") evita que vuelva
+  a interrumpir el cierre de sesión.
 - veredicto:onboarding — 2026-12-13: pendiente, el onboarding todavía no cruza el gate del
   revisor-visual (su veredicto dice NO LISTA). Tras 3 rondas de
   correcciones reales (arreglado: no mostraba la respuesta previa al volver con "atrás";
