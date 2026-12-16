@@ -1211,6 +1211,13 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   en 2 pasos) cuando se le consultó explícitamente. "Cena formal" y "Vacaciones" NO desaparecen
   del producto: siguen siendo ocasiones completas dentro de la app real (el selector de Check en
   app/app/page.tsx conserva las 6) — el onboarding solo simplificó su PRIMERA pregunta.
+- veredicto:landing / veredicto:paywall — 2026-12-15: mismo falso positivo de siempre, esta vez
+  disparado por la fusión con la rama de seguridad del 13-nov (Cloudflare Turnstile): el gate
+  encontró `app/login/page.tsx` y `components/TurnstileLogin.tsx` con fecha más nueva que los
+  veredictos y los marcó "CADUCADOS" — pero esos 2 archivos son la pantalla de LOGIN, no la
+  landing ni el paywall. Verificado con fechas reales de Git: `app/page.tsx` (landing) y
+  `app/paywall/page.tsx` no cambian desde el 2026-10-20, muy antes de sus veredictos vigentes.
+  No se re-renderizan ni se re-certifican porque no hay nada que verificar de nuevo.
 - veredicto:landing / veredicto:paywall — 2026-12-13: el gate automático de cierre de sesión marca
   estos 2 veredictos como "CADUCADOS" porque hay .tsx más nuevos que
   docs/revisiones/landing-veredicto.md y docs/revisiones/paywall-veredicto.md en el repo — pero esa
