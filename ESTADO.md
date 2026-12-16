@@ -261,6 +261,18 @@ diferenciador — Niki da feedback personalizado, no tips genéricos de cuenta d
 venir de un banco gratis de uso comercial tipo Unsplash/Pexels, verificada antes de usarse igual que
 la primera; vigilar si fotos reales disparan la etiqueta "contenido hecho con IA" de TikTok/IG).
 
+Última actualización anterior (2026-11-13) — LIMPIEZA DE CUENTAS FANTASMA (autorizada por el dueño): borradas 97
+cuentas de bot (sin objetivo, sin login, sin Checks, sin eventos) de `auth.users` (+ profiles en
+cascada). Quedan 2: la del dueño (admin, objetivo lleno) y raul_valerio@yahoo.com (compra de prueba
+reembolsada del 27-sep). ⚠️ El bot SIGUE creando cuentas (~3-5/día hasta hoy 13-nov): el límite de 5
+por IP cada 15 min no basta si rota IPs. CONSTRUIDO (en la rama `claude/hopeful-mayer-incxy3`, NO
+publicado): Cloudflare Turnstile (gratis) — `lib/turnstile.ts` + `components/TurnstileLogin.tsx` +
+verificación en `app/api/auth/solicitar-codigo` + CSP en `next.config.ts`; fail-closed en producción.
+⚠️ ANTES DE PUBLICAR (si no, el login queda bloqueado): el dueño crea el sitio en Cloudflare y se
+ponen en Vercel `NEXT_PUBLIC_TURNSTILE_SITE_KEY` (pública) y `TURNSTILE_SECRET_KEY` (secreta, solo
+la pega el dueño en Vercel). Luego probar el login en vivo. También: Next 16.4.0 → 16.4.6 (3 fallas
+críticas nuevas; con 16.4.0 el build se negaba a compilar). Queda `zod` <4.6.6 (alta, no urgente).
+
 Última actualización anterior (2026-11-12) — El dueño publicó hoy jueves el video "La primera comida con la
 familia de su pareja" (`VIDEO-SAB14-comidafamilia-LISTO.mp4`) en TikTok + Meta (Facebook+Instagram)
 + historia de Instagram con su enlace (`?src=ig_comidafamilia`) — se confundió de día (ese video
@@ -1213,6 +1225,11 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   se certificaron LISTA (landing 36/40·16/20·19/20; paywall 37/40·18/20·18/20) — es un falso
   positivo del gate, no un defecto real. No se re-renderizan ni se re-certifican porque no hay nada
   que verificar de nuevo.
+- veredicto:landing y veredicto:paywall — CADUCADOS solo por fecha (2026-11-13), falso positivo igual al
+  del 2026-09-28: el hook compara contra CUALQUIER .tsx más nuevo, y lo único tocado hoy fue el login
+  (`app/login/page.tsx`, `components/TurnstileLogin.tsx`: el widget anti-bot es invisible, sin cambio
+  visual). `app/page.tsx` (landing) y `app/paywall/` NO se tocaron. Se re-lanza el revisor de cada una
+  solo si se toca su código. El login es pantalla secundaria: sin revisor.
 - meta:limite-enlaces-mensual — 2026-10-30: al publicar el carrusel "demo" de semana-04 desde Meta
   Business Suite (Facebook+Instagram, "Crear publicación"), apareció por primera vez el aviso
   "Quedan 0 enlaces" — Meta limita las cuentas SIN "Meta One" (su suscripción de pago) a solo 2
