@@ -33,6 +33,15 @@ por pieza, sin repetir la misma combinación dos veces seguidas.
 Todas las variantes de CTA cierran igual: con la acción real (subir la foto) y la ubicación
 (el link en el perfil) — porque en TikTok el texto de la publicación no tiene link tocable.
 
+**Ajuste del 21-dic (a partir de la pieza "posar" en adelante):** revisando las 9 semanas, el
+lenguaje explícito de la semana 1 ("esta app califica tu outfit", "según una IA") se fue perdiendo
+— desde la semana 2 el contenido quedó narrado como si Niki fuera una persona dando consejos
+("me escribió", "le dije"), sin nombrar nunca que es una app/IA. Dos amistades del dueño vieron el
+contenido, entraron, y no identificaron que podían usarlo ellas mismas. A partir de ahora, CADA
+pieza nombra explícito, al menos una vez (en el CTA hablado/leído o en el texto de publicación),
+que "Niki es la app que analiza tu foto con IA" — sin perder el gancho narrativo, que es el que
+más vistas trae.
+
 ### Reparto de esta semana (sin repetir combinación 2 veces seguidas)
 
 | # | Pieza | Gancho | Eje / CTA |
@@ -173,13 +182,15 @@ reuniones) — y casi nadie sabe cómo pararse en una. Eje: Postura.
 | 4 | Las manos no cuelgan | Una mano en el bolsillo o sosteniendo algo evita que los brazos se vean tiesos en la foto. |
 | 5 | Un segundo antes del flash | Relajar los hombros justo antes de que tomen la foto — la tensión se nota más de lo que crees. |
 | 6 | El resultado | Empezó a pararse adelante en las fotos grupales, en vez de taparse detrás de alguien más. |
-| 7 | CTA Postura | ¿Qué harías tú para mejorar tu postura? Te ayudo, sube tu foto gratis, el link está en mi perfil. |
+| 7 | CTA Postura — en pantalla: "¿Qué harías tú para mejorar tu postura? / Niki es la app que analiza tu foto con IA y te dice qué ajustar, gratis." | Niki es la app que hace esto: analiza tu foto con IA y te dice qué ajustar en 30 segundos. ¿Qué harías tú para mejorar tu postura? Pruébalo gratis, el link está en mi perfil. |
 
-**Texto de la publicación (TikTok):** ¿Siempre sales raro en las fotos grupales? Prueba esto 📸
+**Texto de la publicación (TikTok):** ¿Siempre sales raro en las fotos grupales? Niki es la app que
+te dice qué ajustar con tu propia foto 📸 Pruébala gratis, el link está en mi perfil.
 #fotogrupal #posturacorrecta #comoposar #tipsdefotografia #temporadadefiestas
 
-**Texto IG/FB:** "Odio las fotos grupales, siempre salgo rígido." Esto fue lo que le dije. ¿Qué
-harías tú para mejorar tu postura? Sube tu foto gratis, el link está en mi perfil.
+**Texto IG/FB:** "Odio las fotos grupales, siempre salgo rígido." Esto fue lo que le dijo Niki, la
+app que analiza tu foto con IA. ¿Qué harías tú para mejorar tu postura? Pruébala gratis, el link
+está en mi perfil.
 
 ---
 
@@ -204,14 +215,15 @@ brille).
 | 5 | Foto real (mujer) + "Es mi primer brindis de medianoche con amigos nuevos. Quiero brillar un poco esa noche." |
 | 6 | Niki: "Un solo accesorio o prenda con brillo es suficiente — el resto puede quedarse simple." |
 | 7 | La clave: "A los dos les preocupaba lo mismo: verse especiales sin exagerar. Un solo detalle que brille." |
-| 8 | CTA general: "¿Y si le preguntas tú también a Niki? Sube tu foto gratis, el link está en mi perfil." |
+| 8 | CTA general: "Niki es la app que analiza tu foto con IA y te dice qué ajustar, gratis. ¿Y si le preguntas tú también? Sube tu foto, el link está en mi perfil." |
 
-**Texto de la publicación (TikTok):** Para el brindis de medianoche no hace falta disfrazarte,
-con un solo brillo ya es suficiente ✨ #añonuevo #brindisdemedianoche #queponerme #finde2026
-#tipsdeestilo
+**Texto de la publicación (TikTok):** Para el brindis de medianoche no hace falta disfrazarte, con
+un solo brillo ya es suficiente ✨ Niki es la app que te dice exactamente cuál, analizando tu
+propia foto con IA. #añonuevo #brindisdemedianoche #queponerme #finde2026 #tipsdeestilo
 
-**Texto IG/FB:** Dos personas me escribieron por el brindis de medianoche. Acá lo que les dije 👇
-¿Y si le preguntas tú también a Niki? Sube tu foto gratis, el link está en mi perfil.
+**Texto IG/FB:** Dos personas me escribieron por el brindis de medianoche. Acá lo que les dijo
+Niki, la app que analiza tu foto con IA 👇 ¿Y si le preguntas tú también? Sube tu foto gratis, el
+link está en mi perfil.
 
 ---
 
@@ -239,14 +251,15 @@ Actitud (seguridad al salir).
 | 5 | Foto real (mujer) + "Vamos a salir a celebrar que empieza el año. No quiero verme igual que siempre, pero tampoco exagerar." |
 | 6 | Niki: "Un abrigo con un poco de brillo o textura sobre lo que ya usarías normalmente cambia todo el look." |
 | 7 | La clave: "A los dos les preocupaba lo mismo: que se les notara el esfuerzo. Un solo cambio sobre tu outfit de siempre." |
-| 8 | CTA Actitud: "¿Qué harías tú para sentirte más seguro? Te ayudo — sube tu foto gratis, el link está en mi perfil." |
+| 8 | CTA Actitud: "Niki es la app que analiza tu foto con IA y te dice en 30 segundos qué ajustar, gratis. ¿Qué harías tú para sentirte más seguro? Sube tu foto, el link está en mi perfil." |
 
 **Texto de la publicación (TikTok):** La primera salida del año no necesita un outfit nuevo,
-necesita un solo cambio 🌃 #añonuevo #salirconamigos #queponerme #enero2027 #tipsdeestilo
+necesita un solo cambio 🌃 Niki es la app que te dice cuál, analizando tu propia foto con IA.
+#añonuevo #salirconamigos #queponerme #enero2027 #tipsdeestilo
 
 **Texto IG/FB:** Dos personas me escribieron por la misma ocasión: la primera salida del año.
-Esto les dije 👇 ¿Qué harías tú para sentirte más seguro? Sube tu foto gratis, el link está en mi
-perfil.
+Esto les dijo Niki, la app que analiza tu foto con IA 👇 ¿Qué harías tú para sentirte más seguro?
+Sube tu foto gratis, el link está en mi perfil.
 
 ---
 

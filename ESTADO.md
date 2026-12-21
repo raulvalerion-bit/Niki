@@ -1,4 +1,20 @@
-Última actualización: 2026-12-21 (sesión 3) — FEEDBACK CUALITATIVO REAL + ARREGLO DE LA PANTALLA
+Última actualización: 2026-12-21 (sesión 4) — CONTENIDO SIN NOMBRAR QUE NIKI ES UNA APP. Revisando
+los guiones de las 9 semanas (a raíz de la hipótesis del dueño), se confirmó: en semana-01 el gancho
+decía textual "esta app califica tu outfit"/"según una IA" — ese lenguaje se perdió desde la semana
+2, el contenido quedó narrado como si Niki fuera una persona dando consejos, sin nombrar nunca que
+es una app/IA. En semana-04 se probó mostrar la app por dentro y se descartó por tener MENOS vistas
+(82 vs 98-158) que el contenido narrativo — decisión tomada solo con vistas, nunca se midió el clic
+real al link (que hasta ahora casi no se podía medir por el bug del `?` arreglado hoy). Se ajustaron
+las 3 piezas de esta semana que faltaban por publicar (`posar` mar 22-dic, `brindis` sáb 26-dic,
+`salida` lun 28-dic): su CTA de cierre ahora nombra explícito "Niki es la app que analiza tu foto
+con IA y te dice qué ajustar, gratis" — en `GUIONES.md`, `carrusel.html` (láminas brindis-8 y
+salida-8 re-exportadas a PNG) y `videos.html` (escena posar-7 re-exportada a PNG, con nueva clase
+`.sub` agregada al estilo). Se dejó una nota en `GUIONES.md` para que las próximas semanas hereden
+este estándar. ⚠️ PENDIENTE DEL DUEÑO: `contenido/semana-09/posar.mp4` ya estaba grabado con la voz
+VIEJA (sin la frase nueva) — hay que volver a grabar/armar ese video con el guion actualizado antes
+de publicarlo el 22-dic; los carruseles (brindis/salida) sí quedan listos, son solo imágenes.
+
+Última actualización anterior (2026-12-21, sesión 3) — FEEDBACK CUALITATIVO REAL + ARREGLO DE LA PANTALLA
 DE RESULTADO DEL ONBOARDING. El dueño mostró la app a 2 amistades (no el avatar ideal, pero señal
 real): SÍ entraron por el enlace de Instagram, pero NO subieron su foto y dijeron textual "estaba
 bien pero no le veía un valor agregado... se veía muy simple". Causa raíz encontrada en el código: la
