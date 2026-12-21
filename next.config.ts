@@ -29,6 +29,20 @@ const csp = [
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+  // 2026-12-21: varios clics reales desde historias de Instagram llegaban a
+  // holaniki.com/src=ig_X (falta el "?") en vez de holaniki.com/?src=ig_X — un 404 en
+  // lugar de la página de ventas. docs/copy/semana-*/COMO-SUBIRLO.md siempre tuvo el
+  // enlace correcto con "?"; el enlace se rompe al pegarlo en el sticker de Instagram.
+  // Esta regla rescata ese tráfico sin depender de que el enlace se pegue perfecto.
+  async redirects() {
+    return [
+      {
+        source: "/src=:valor",
+        destination: "/?src=:valor",
+        permanent: false,
+      },
+    ];
+  },
   // PROBADO y DESCARTADO 2026-10-20 (/velocidad): experimental.inlineCss duplica el CSS
   // (una vez en <style>, otra en el payload de hidratación RSC — advertencia documentada
   // en node_modules/next/dist/docs/.../inlineCss.md) y en esta app eso pesó más de lo que

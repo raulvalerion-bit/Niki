@@ -1,4 +1,47 @@
-Última actualización: 2026-12-21 (retomar) — DOS COSAS CERRADAS. (1) Revisados los 65 avisos
+Última actualización: 2026-12-21 (sesión 2, /conversion) — DIAGNÓSTICO REAL DE POR QUÉ NADIE COMPRA
+TRAS 2+ MESES, con datos (Vercel Web Analytics + Supabase), a pedido del dueño tras recibir
+feedback en persona ("no le veo el valor agregado") y notar que TikTok crece en vistas pero cero
+ventas. HALLAZGOS (HECHO, no opinión):
+1. CERO clientes reales y CERO cuentas reales creadas en 2+ meses — Supabase confirma solo 2 perfiles
+   (el admin del dueño + su cuenta de prueba reembolsada de sept). El evento `onboarding_inicio` se
+   disparó 1 sola vez en TODO el período; `onboarding_resultado` y `paywall_pago_click`, CERO veces.
+   El código de medición está bien cableado (verificado en el código) — el problema no es un bug de
+   medición, es que casi nadie llega.
+2. La inmensa mayoría de las "246 visitas" que reporta Vercel desde octubre NO son personas reales:
+   83% aparecen como "escritorio" (imposible para una audiencia de TikTok/IG, que es ~100% celular)
+   y páginas como /privacidad, /reembolsos, /terminos tienen MÁS "visitas" (~123-124 cada una) que la
+   página de ventas misma (63) — patrón clásico de un robot/rastreador recorriendo todas las páginas,
+   no de personas. Filtrando solo celular (la señal real): apenas 27 visitas a la página de ventas y
+   UNA sola persona llegó al recorrido de bienvenida, en 2.5 meses.
+3. 🐛 ENCONTRADO Y CORREGIDO: varios clics reales desde historias de Instagram (`ig_sinropa`,
+   `ig_seguro`, `ig_regalo`, `ig_papas`, `ig_gala`, `ig_nochevieja`, `ig_perfil`, `ig_perfilcitas`,
+   `ig_trabajonuevo`, y más — 23 visitas en total medidas) llegaban a `holaniki.com/src=ig_X` (sin el
+   signo `?`) en vez de `holaniki.com/?src=ig_X` — la app los recibía con un "esta página no existe"
+   en lugar de la página de ventas. Los documentos de instrucciones (`COMO-SUBIRLO.md`) siempre
+   tuvieron el enlace correcto con el `?`; se rompe al pegarlo en el sticker de Instagram (causa
+   exacta sin confirmar). CORREGIDO DE RAÍZ en `next.config.ts` (regla de redirección permanente: no
+   importa cómo se pegue el enlace, ya no depende de que esté perfecto) — verificado en vivo
+   (devuelve 307 → `/?src=...` → página de ventas 200 OK).
+4. El bio de TikTok (a diferencia del de Instagram, que sí es tocable) sigue sin poder tener un
+   enlace que se pueda tocar mientras la cuenta tenga menos de 1,000 seguidores (decisión conocida
+   desde el 2026-10-08, ver "Servicios externos"/redes) — confirmado también por los datos: CERO
+   visitas con referencia de tiktok.com en todo el período. Quien ve un video tiene que ESCRIBIR a
+   mano la dirección — la fricción más alta posible. PENDIENTE DE CONFIRMAR CON EL DUEÑO: ¿la cuenta
+   ya llegó a 1,000 seguidores?
+CONCLUSIÓN: el "cuello de botella" no es el paywall ni el copy de la app — es el PUENTE entre
+TikTok/Instagram y la página de ventas, que hasta ahora dejaba pasar a casi nadie real. Con tan
+pocas visitas limpias (27 en 2.5 meses) es HONESTO decir que todavía no hay evidencia suficiente
+para diagnosticar si el copy de la landing/onboarding/paywall convence o no — eso se evalúa después
+de conseguir tráfico real, no antes (checkpoint del 60: 100 sesiones limpias o 20 clics a Hotmart).
+El comentario de "no le veo el valor agregado" de las conversaciones en persona es una señal
+DISTINTA y real (del discurso verbal, no de la app), tratada aparte — ver nota debajo.
+PENDIENTE PARA LA PRÓXIMA SESIÓN: instrumentar el embudo completo (vista de landing, cada paso del
+onboarding, visibilidad real del paywall —no solo el click—, regreso de Hotmart) según
+`36-ANALITICA-Y-EVENTOS.md`/`60-OPERACION-DE-CONVERSION.md`, para que la PRÓXIMA vez que haya
+tráfico real se pueda saber con precisión en qué paso se cae la gente. También: filtrar el tráfico
+de robots del panel (hoy infla las cifras y puede esconder señales reales).
+
+Última actualización anterior (2026-12-21, sesión 1, retomar) — DOS COSAS CERRADAS. (1) Revisados los 65 avisos
 pendientes de audit-conversion: ninguno era un problema real (ver detalle completo en "Problemas
 conocidos" → audit-conversion), todos resultaron ser limitaciones conocidas del propio verificador
 automático (confunde código con copy, confunde el logo/anillo de progreso con íconos de lista, no
