@@ -10,9 +10,13 @@ las 3 piezas de esta semana que faltaban por publicar (`posar` mar 22-dic, `brin
 con IA y te dice qué ajustar, gratis" — en `GUIONES.md`, `carrusel.html` (láminas brindis-8 y
 salida-8 re-exportadas a PNG) y `videos.html` (escena posar-7 re-exportada a PNG, con nueva clase
 `.sub` agregada al estilo). Se dejó una nota en `GUIONES.md` para que las próximas semanas hereden
-este estándar. ⚠️ PENDIENTE DEL DUEÑO: `contenido/semana-09/posar.mp4` ya estaba grabado con la voz
-VIEJA (sin la frase nueva) — hay que volver a grabar/armar ese video con el guion actualizado antes
-de publicarlo el 22-dic; los carruseles (brindis/salida) sí quedan listos, son solo imágenes.
+este estándar. ✅ `contenido/semana-09/posar.mp4` RE-ARMADO en la misma sesión (no hacía falta que
+el dueño grabara nada: la voz es sintética, no la suya) — mismo método de siempre (voz es-MX-
+DaliaNeural +14%/+7% con msedge-tts@2.1.1, ffmpeg-static + zoompan sutil, todo en una carpeta
+temporal fuera del proyecto), las 7 escenas completas (no solo la 7) para evitar desajustes de
+empalme, 40.8s, video+audio verificados con ffmpeg -i + 2 fotogramas extraídos (inicio y cierre)
+confirmando el texto nuevo sin cortes. Las 3 piezas de diciembre (posar/brindis/salida) quedan
+100% listas para publicar en sus fechas.
 
 Última actualización anterior (2026-12-21, sesión 3) — FEEDBACK CUALITATIVO REAL + ARREGLO DE LA PANTALLA
 DE RESULTADO DEL ONBOARDING. El dueño mostró la app a 2 amistades (no el avatar ideal, pero señal
