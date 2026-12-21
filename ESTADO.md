@@ -1,11 +1,22 @@
-Última actualización: 2026-12-21 (retomar) — REVISADOS LOS 65 AVISOS PENDIENTES DE AUDIT-CONVERSION:
-ninguno era un problema real (ver detalle completo en "Problemas conocidos" → audit-conversion),
-todos resultaron ser limitaciones conocidas del propio verificador automático (confunde código con
-copy, confunde el logo/anillo de progreso con íconos de lista, no reconoce el componente de borde
-degradé que SÍ existe, y confunde la palabra en inglés "animate" con voseo). No se tocó ningún
-archivo de código — nada que corregir en la app. Pendiente real que queda abierto (el otro punto
-suelto de la sesión del 13-dic): revisar el TEXTO de las preguntas del onboarding para que generen
-más inquietud real antes de la solución — todavía sin empezar.
+Última actualización: 2026-12-21 (retomar) — DOS COSAS CERRADAS. (1) Revisados los 65 avisos
+pendientes de audit-conversion: ninguno era un problema real (ver detalle completo en "Problemas
+conocidos" → audit-conversion), todos resultaron ser limitaciones conocidas del propio verificador
+automático (confunde código con copy, confunde el logo/anillo de progreso con íconos de lista, no
+reconoce el componente de borde degradé que SÍ existe, y confunde la palabra en inglés "animate"
+con voseo). (2) TEXTO DEL ONBOARDING PROFUNDIZADO (el otro pendiente del 13-dic): los 4 mensajes
+de la pantalla "No es falta de estilo" (paso tras elegir el dolor) solo usaban la capa superficial
+del dolor del usuario; se agregó la capa emocional/identidad ya validada en FICHA-AVATAR.md y ya
+usada con éxito en la landing (pánico de los 5 segundos, miedo a "seguir siendo el invisible",
+etc. — mismas palabras literales, nada inventado). Cambio en `app/onboarding/page.tsx` →
+`RECONOCIMIENTO_DOLOR`. Verificado: tsc ✓ · build ✓ · audit-conversion sin críticos nuevos (sigue
+en 65, mismos de siempre) · probado en vivo navegando las 4 variantes en un servidor local aparte
+(puerto 3010, para no chocar con otro proyecto que corría en el 3000) — captura de las 4 revisada,
+texto completo sin cortes en las 3-4 líneas a 375px. NO se re-lanzó el revisor-visual completo
+(cambio de solo copy sobre una pantalla ya aprobada directamente por el dueño, no un rediseño;
+el veredicto NO LISTA de 35/40 sigue igual, sin empeorar — nada en el cambio toca usabilidad
+estructural). Aviso aparte, sin bloquear: el linter de diseño marcó 5 valores arbitrarios en el
+mismo archivo, TODOS preexistentes de septiembre, ajenos a este cambio (ver "diseno:onboarding"
+en Problemas conocidos).
 
 Última actualización anterior (2026-12-15, contenido-semanal) — LOTE DE SEMANA 9 ARMADO Y VERIFICADO (en
 `contenido/semana-09/`). El dueño notó que 8 semanas seguidas usaron el mismo gancho de apertura
@@ -1184,10 +1195,10 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
 - Cuando exista la app interna: montar los screenshots reales en el carrusel de la landing y volver a pasar el revisor-visual para cerrar esa puerta del todo
 
 ## Próxima sesión — primer pendiente
-- Revisar el TEXTO de las preguntas del onboarding (app/onboarding/page.tsx): el dueño quiere
-  evaluar si conviene ajustarlas para que generen más inquietud real en el usuario (que sienta
-  más el problema/dolor antes de llegar a la solución), no solo que sean claras. Pendiente desde
-  2026-12-13, a retomar con FICHA-AVATAR.md en mano (dolores/objeciones) antes de tocar copy.
+- ✅ RESUELTO 2026-12-21: el texto de las 4 respuestas de "dolor" del onboarding ya se profundizó
+  con la capa emocional/identidad de FICHA-AVATAR.md (detalle arriba, en la última actualización).
+  No quedó ningún pendiente nuevo de esto — si en el futuro se quiere ir más allá (ej. agregar un
+  paso de "costo de inacción" explícito), sería una decisión de producto nueva, no algo abierto.
 
 ## Problemas conocidos ⚠️
 - audit-conversion — 2026-12-21: REVISADOS LOS 65 CRÍTICOS + 23 AVISOS UNO POR UNO (pendiente
@@ -1343,6 +1354,16 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   (2026-09-19), no tocados en el arreglo de rate-limit del 2026-10-22. Fuera de alcance de esa
   tarea (cambios mínimos); pendiente de un pulido aparte si se decide revisar `login` a fondo
   (pantalla secundaria, no una de las 4 del dinero).
+- diseno:onboarding — 2026-12-21: mismo linter, mismo patrón, ahora en `app/onboarding/page.tsx`
+  (h-[3px] de la barra de progreso, max-w-[480px] del modal de salida, text-[20px]/[14px]/[14px]
+  del mismo modal) — las 5 son PREEXISTENTES de los commits `ea60c168` (17-sep) y `4ae1c92e`
+  (25-sep), verificado con `git blame`; ninguna tocada en el cambio de hoy (solo se editaron los
+  4 textos de `RECONOCIMIENTO_DOLOR`, confirmado con `git diff`). Nota aparte: 2 de las 5 son
+  tamaños de TEXTO (20px/14px), no espaciado — la escala 4-8-12-16-24-32-48-64 es para
+  espaciado/tamaño de caja (14-LEYES-DE-DISENO), no para tipografía (su propia regla usa
+  28-40/17-20/15-16/12-13); el linter no distingue ambos casos, mismo tipo de limitación ya
+  visto en audit-conversion.sh. Fuera de alcance de un cambio de solo copy; no se toca sin pasar
+  de nuevo por el revisor-visual (onboarding es pantalla del dinero).
 - veredicto:landing / veredicto:paywall — 2026-10-26: RECONFIRMADO, mismo falso positivo que el
   2026-10-22/21/17 — el hook pre-stop compara contra CUALQUIER .tsx más nuevo del repo (sigue
   comparando contra `app/app/progreso/page.tsx`, `app/login/page.tsx` y `components/app/HoyInicio.tsx`,

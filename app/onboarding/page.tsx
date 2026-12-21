@@ -120,11 +120,16 @@ const DOLOR_ICONO: Record<string, LucideIcon> = {
   todo: HelpCircle,
 };
 
+// Actualizado 2026-12-21: se profundiza cada texto con la capa emocional/identidad
+// del dolor (dolor #3 "pánico de los 5 segundos", #4 "debilidad", #5 "el invisible"
+// de FICHA-AVATAR.md) — antes solo usaban la capa superficial, mientras la landing
+// ya agita con esa capa más fuerte desde el día 1. Mismas palabras literales de la
+// ficha, nada inventado.
 const RECONOCIMIENTO_DOLOR: Record<string, string> = {
-  outfit: 'Nadie te enseñó a leer tu propio armario, y tus amigos solo dicen "te ves bien" por compromiso. El Check de Presencia te lo dice claro.',
-  postura: 'La postura es difícil de corregir por tu cuenta: no te ves desde afuera en el momento. El Check de Presencia te muestra exactamente qué ajustar.',
-  actitud: 'La mirada es lo que menos feedback recibe — nadie te dice "baja los hombros" en el espejo. Eso es justo lo que el Check de Presencia sí te dice.',
-  todo: 'Cuando es "un poco de todo", el problema no es tu ropa: es no tener una retroalimentación honesta. Eso es lo que hace el Check de Presencia.',
+  outfit: 'Por eso te da pánico salir mal vestido y arruinarlo en 5 segundos. El Check de Presencia te lo dice claro, antes de salir.',
+  postura: 'Temes que tu postura transmita debilidad en vez de energía — y no te ves desde afuera para corregirla. El Check de Presencia te dice qué ajustar.',
+  actitud: 'Temes quedarte siendo "el invisible" porque nadie te dice la verdad, ni siquiera "baja los hombros". El Check de Presencia sí te la dice.',
+  todo: 'Cuando es "un poco de todo", sigues perdiendo tiempo cada día sin un plan claro. El Check de Presencia te da ese plan, con retroalimentación honesta.',
 };
 
 // Ejemplo del TONO del feedback (objeción #3 de FICHA-AVATAR: "consejos genéricos
