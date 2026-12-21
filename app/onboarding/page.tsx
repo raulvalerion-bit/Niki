@@ -58,11 +58,12 @@ import {
   Compass,
   Flame,
   Rocket,
-  Lock,
   Check,
   X,
   AlertTriangle,
   MoreHorizontal,
+  ShoppingBag,
+  ArrowUp,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
@@ -144,6 +145,47 @@ const EJEMPLO_AJUSTE: Record<string, string> = {
   vacaciones: 'Los colores claros te favorecen con sol. Una camisa ligera abierta sobre la playera se ve más pensada y fresca.',
   otro: 'Tu estilo ya va bien encaminado. Cuida que la ropa esté bien ajustada y los colores combinen entre sí: eso se nota de inmediato.',
 };
+
+// Demo de la pantalla de resultado (2026-12-21): feedback real de dueños de amigos
+// cercanos que SÍ entraron a la app pero no subieron su foto ("se veía muy simple,
+// no le vi un valor agregado") — mostraban 3 íconos con candado, cero contenido.
+// Se agregan 3 tarjetas de ejemplo (sin número/puntaje — ver nota de arriba de
+// EJEMPLO_AJUSTE sobre por qué nunca se inventa un puntaje) con un comentario
+// concreto por eje, en 3ª persona (nunca "tú") para no confundirse con un
+// análisis del usuario. Mismo tono que EJEMPLO_AJUSTE, frases nuevas por eje.
+const EJEMPLO_EJES: Record<string, { outfit: string; postura: string; actitud: string }> = {
+  entrevista: {
+    outfit: 'El outfit se ve profesional y bien planchado — justo lo que pide una entrevista.',
+    postura: 'Los hombros caen hacia adelante: llevarlos atrás antes de entrar cambia la presencia al instante.',
+    actitud: 'La mirada es firme; sumarle una sonrisa al saludar la hace sentir más cercana sin perder seriedad.',
+  },
+  cita: {
+    outfit: 'Ese color favorece mucho la piel — buena elección para una primera cita.',
+    postura: 'La postura es buena, solo los brazos se ven algo tensos: relajarlos ayuda.',
+    actitud: 'Se nota un poco de nervios; una sonrisa de más al inicio baja esa tensión al toque.',
+  },
+  negocios: {
+    outfit: 'Los tonos neutros dan autoridad — van perfecto para la reunión.',
+    postura: 'La cabeza baja un poco al hablar, y eso le resta peso a las palabras. Mantenerla paralela al piso ayuda.',
+    actitud: 'El tono es firme. Bajar un poco la velocidad al hablar se siente más en control.',
+  },
+  amigos: {
+    outfit: 'El look se ve cómodo y actual para salir.',
+    postura: 'Se mueve con naturalidad, se nota comodidad.',
+    actitud: 'Los brazos cruzados seguido hacen ver más cerrado de lo que en verdad es — soltarlos abre la actitud.',
+  },
+  otro: {
+    outfit: 'El estilo ya va bien encaminado — la combinación de colores funciona.',
+    postura: 'Se para derecho casi todo el tiempo, solo cuidar no encorvarse al sentarse.',
+    actitud: 'Transmite calma. Un poco más de contacto visual lo redondea.',
+  },
+};
+
+const EJES_EJEMPLO: { clave: 'outfit' | 'postura' | 'actitud'; titulo: string; icon: LucideIcon }[] = [
+  { clave: 'outfit', titulo: 'Outfit', icon: ShoppingBag },
+  { clave: 'postura', titulo: 'Postura', icon: ArrowUp },
+  { clave: 'actitud', titulo: 'Actitud', icon: Check },
+];
 
 const CLAVE_BORRADOR = 'niki_onboarding_borrador';
 
@@ -802,12 +844,15 @@ function PantallaResultado({
   ocasionLabel,
   dolorLabel,
   tiempoValor,
+  ocasionValor,
 }: {
   objetivoLabel: string;
   ocasionLabel: string;
   dolorLabel: string;
   tiempoValor: string;
+  ocasionValor: string;
 }) {
+  const ejemploEjes = EJEMPLO_EJES[ocasionValor] ?? EJEMPLO_EJES.otro;
   const tiempoLabel = TIEMPO_LABEL_CORTO[tiempoValor] ?? 'tu ritmo';
   const reduce = useReducedMotion();
   return (
@@ -850,20 +895,35 @@ function PantallaResultado({
         </span>
       </p>
 
-      <p className="mt-6 text-[14px] font-semibold text-[var(--text-primary)]">
-        Lo que Niki va a revisar en tu foto:
-      </p>
-      <ul className="mt-2 flex justify-center gap-2" aria-label="Se desbloquea al activar tu plan">
-        {['Outfit', 'Postura', 'Actitud'].map((eje) => (
-          <li
-            key={eje}
-            className="flex items-center gap-1 rounded-full bg-[color-mix(in_oklab,var(--accent)_12%,transparent)] px-3 py-1 text-[13px] font-medium text-[var(--text-primary)]"
-          >
-            <Lock size={12} color="var(--accent)" aria-hidden="true" />
-            {eje}
-          </li>
-        ))}
-      </ul>
+      <motion.div
+        initial={reduce ? false : { opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={reduce ? { duration: 0 } : { duration: 0.3, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+        className="mt-6 w-full rounded-[var(--radius-card)] border border-[color-mix(in_oklab,var(--accent)_22%,transparent)] bg-[var(--surface)] p-4 text-left shadow-[var(--shadow-1)]"
+      >
+        <span className="inline-block rounded-full border border-[color-mix(in_oklab,var(--text-tertiary)_35%,transparent)] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.06em] text-[var(--text-tertiary)]">
+          Ejemplo real · no es tu foto
+        </span>
+        <p className="mt-2 text-[13px] text-[var(--text-primary)]">
+          Así se ve un Check ya desbloqueado. El tuyo sale de tu propia foto, apenas actives tu plan.
+        </p>
+        <div className="mt-3 flex flex-col gap-3">
+          {EJES_EJEMPLO.map((eje) => {
+            const Icono = eje.icon;
+            return (
+              <div key={eje.clave} className="flex items-start gap-3">
+                <span className="flex size-7 shrink-0 items-center justify-center rounded-[var(--radius-button)] bg-[color-mix(in_oklab,var(--accent)_12%,transparent)]">
+                  <Icono size={14} color="var(--accent)" aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-[12px] font-bold text-[var(--text-primary)]">{eje.titulo}</p>
+                  <p className="text-[13px] leading-[1.4] text-[var(--text-primary)]">{ejemploEjes[eje.clave]}</p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </motion.div>
       {/* CTA fijo abajo: el paso al plan siempre visible, también en pantallas de 667px. */}
       <div className="fixed inset-x-0 bottom-0 z-10 mx-auto w-full max-w-[480px] bg-[linear-gradient(to_top,color-mix(in_oklab,var(--sunset-2)_40%,var(--bg))_30%,transparent)] px-5 pb-[max(16px,env(safe-area-inset-bottom))] pt-6">
         <EnlaceCta
@@ -1181,6 +1241,7 @@ export default function Onboarding() {
               ocasionLabel={ocasionLabel}
               dolorLabel={dolorLabel || 'Tu presencia'}
               tiempoValor={respuestas.tiempo ?? 'express'}
+              ocasionValor={respuestas.ocasion ?? 'entrevista'}
             />
           )}
         </motion.div>

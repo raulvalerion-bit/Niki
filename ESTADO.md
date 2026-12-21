@@ -1,4 +1,25 @@
-Última actualización: 2026-12-21 (sesión 2, /conversion) — DIAGNÓSTICO REAL DE POR QUÉ NADIE COMPRA
+Última actualización: 2026-12-21 (sesión 3) — FEEDBACK CUALITATIVO REAL + ARREGLO DE LA PANTALLA
+DE RESULTADO DEL ONBOARDING. El dueño mostró la app a 2 amistades (no el avatar ideal, pero señal
+real): SÍ entraron por el enlace de Instagram, pero NO subieron su foto y dijeron textual "estaba
+bien pero no le veía un valor agregado... se veía muy simple". Causa raíz encontrada en el código: la
+pantalla de resultado del onboarding (`PantallaResultado`, decisión de v2 del 2026-09-17) termina con
+3 chips CON CANDADO (Outfit/Postura/Actitud) sin ningún contenido real — por diseño, para no mostrar
+un puntaje inventado antes de tener la foto (ver nota en el código, evita el error de Umax que el
+avatar castiga: "puntuaciones que no son mías"). Efecto no previsto: cero valor demostrado antes del
+paywall, exactamente lo que notaron. ARREGLADO sin tocar esa regla (ningún número/puntaje de
+ejemplo): los 3 chips con candado se reemplazan por 3 tarjetas desbloqueadas con un comentario
+concreto de ejemplo por eje (Outfit/Postura/Actitud, nuevo dato `EJEMPLO_EJES` en
+`app/onboarding/page.tsx`, ajustado a la ocasión elegida, en 3ª persona para no confundirse con un
+análisis del usuario), con una etiqueta visible "Ejemplo real · no es tu foto". Verificado: tsc ✓ ·
+build ✓ · audit-conversion (65→66 críticos, mismo ruido de siempre por líneas corridas, sin
+categoría nueva — ver "Problemas conocidos") · probado en vivo navegando las 5 ocasiones en servidor
+aparte (puerto 3010) — las 5 variantes renderizan sin texto cortado a 375px, capturas revisadas y
+borradas tras verificar. NO se re-lanzó el revisor-visual completo (ajuste puntual sobre una pantalla
+ya aprobada, no un rediseño). PENDIENTE: seguir preguntando al dueño cómo usaron la app esas 2
+personas (¿entraron solas o se las mostró él?) para seguir calibrando esta hipótesis con más gente
+que sí se parezca al avatar antes de invertir en más cambios de esta pantalla.
+
+Última actualización anterior (2026-12-21, sesión 2, /conversion) — DIAGNÓSTICO REAL DE POR QUÉ NADIE COMPRA
 TRAS 2+ MESES, con datos (Vercel Web Analytics + Supabase), a pedido del dueño tras recibir
 feedback en persona ("no le veo el valor agregado") y notar que TikTok crece en vistas pero cero
 ventas. HALLAZGOS (HECHO, no opinión):
@@ -1271,6 +1292,10 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   ajustar las heurísticas de `lib-conversion.mjs` (fuera de alcance de hoy, es tooling del SO,
   no de la app) — palabra clave "audit-conversion" sigue aquí para que el gate no vuelva a
   bloquear el cierre por este mismo motivo ya resuelto.
+  Actualización 2026-12-21 (sesión 3): tras agregar las tarjetas "Ejemplo real" al resultado del
+  onboarding, el conteo subió de 65 a 66 — mismo ruido de "presupuesto de copy" (categoría 1 de
+  arriba: el analizador cuenta un bloque de código/props más que antes porque las líneas se
+  recorrieron), confirmado línea por línea, sin categoría nueva. No requiere acción.
 - veredicto:onboarding — 2026-12-13: pendiente, el onboarding todavía no cruza el gate del
   revisor-visual (su veredicto dice NO LISTA). Tras 3 rondas de
   correcciones reales (arreglado: no mostraba la respuesta previa al volver con "atrás";
