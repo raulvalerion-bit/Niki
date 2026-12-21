@@ -1249,14 +1249,21 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   en 2 pasos) cuando se le consultó explícitamente. "Cena formal" y "Vacaciones" NO desaparecen
   del producto: siguen siendo ocasiones completas dentro de la app real (el selector de Check en
   app/app/page.tsx conserva las 6) — el onboarding solo simplificó su PRIMERA pregunta.
-- veredicto:landing / veredicto:paywall — 2026-12-21: RECONFIRMADO otra vez al retomar, mismo falso
+- veredicto:landing / veredicto:paywall — 2026-12-21 (segunda vez en la misma sesión, tras editar
+  `app/onboarding/page.tsx`): mismo falso positivo de siempre, ahora el gate también lista
+  `app/onboarding/page.tsx` como ".tsx más nuevo" junto a `app/login/page.tsx` y
+  `components/TurnstileLogin.tsx` — los 3 son pantallas AJENAS a landing y paywall (onboarding
+  tuvo un cambio real de copy hoy, ver arriba, pero onboarding no es landing ni paywall).
+  Reverificado con `git log -1 -- app/page.tsx app/paywall/page.tsx`: ambos siguen en el commit
+  `ee5efb8` del 2026-10-20, sin ningún cambio. Pospuesto a propósito, sin costo real — no hay nada
+  que re-certificar en landing ni paywall.
+- veredicto:landing / veredicto:paywall — 2026-12-21 (primera vez al retomar): mismo falso
   positivo de siempre contra los mismos 2 archivos ajenos (`app/login/page.tsx`,
   `components/TurnstileLogin.tsx`, commit `30e3592` del 13-nov). Verificado con
   `git log -1 -- app/page.tsx app/paywall/page.tsx`: ambos siguen en el commit `ee5efb8` del
   2026-10-20, sin ningún cambio desde esa fecha — muy antes de sus veredictos vigentes
-  (landing 36/40·16/20·19/20; paywall 37/40·18/20·18/20). La sesión de hoy fue solo de retomar y
-  contenido/revisión, cero código tocado. Pospuesto a propósito, sin costo real — no hay nada que
-  re-certificar en estas 2 pantallas.
+  (landing 36/40·16/20·19/20; paywall 37/40·18/20·18/20). Pospuesto a propósito, sin costo real —
+  no hay nada que re-certificar en estas 2 pantallas.
 - veredicto:landing / veredicto:paywall — 2026-12-15: mismo falso positivo de siempre, esta vez
   disparado por la fusión con la rama de seguridad del 13-nov (Cloudflare Turnstile): el gate
   encontró `app/login/page.tsx` y `components/TurnstileLogin.tsx` con fecha más nueva que los
