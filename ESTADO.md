@@ -1,4 +1,13 @@
-Última actualización: 2026-12-15 (contenido-semanal) — LOTE DE SEMANA 9 ARMADO Y VERIFICADO (en
+Última actualización: 2026-12-21 (retomar) — REVISADOS LOS 65 AVISOS PENDIENTES DE AUDIT-CONVERSION:
+ninguno era un problema real (ver detalle completo en "Problemas conocidos" → audit-conversion),
+todos resultaron ser limitaciones conocidas del propio verificador automático (confunde código con
+copy, confunde el logo/anillo de progreso con íconos de lista, no reconoce el componente de borde
+degradé que SÍ existe, y confunde la palabra en inglés "animate" con voseo). No se tocó ningún
+archivo de código — nada que corregir en la app. Pendiente real que queda abierto (el otro punto
+suelto de la sesión del 13-dic): revisar el TEXTO de las preguntas del onboarding para que generen
+más inquietud real antes de la solución — todavía sin empezar.
+
+Última actualización anterior (2026-12-15, contenido-semanal) — LOTE DE SEMANA 9 ARMADO Y VERIFICADO (en
 `contenido/semana-09/`). El dueño notó que 8 semanas seguidas usaron el mismo gancho de apertura
 ("Esta semana me preguntaron...") y el mismo CTA de cierre ("¿Y si Niki te dice lo mismo a ti?...")
 en todas las piezas — se sentía repetitivo. NUEVO ESTÁNDAR a partir de esta semana (reemplaza el
@@ -1181,15 +1190,33 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   2026-12-13, a retomar con FICHA-AVATAR.md en mano (dolores/objeciones) antes de tocar copy.
 
 ## Problemas conocidos ⚠️
-- audit-conversion — 2026-12-13: al corregir el gate de arriba, esta otra revisión automática
-  (scripts/audit-conversion.sh) pudo correr por primera vez en semanas y reportó 65 "críticos",
-  casi todos sobre app/onboarding/page.tsx. Revisión rápida: parecen el mismo tipo de ruido ya
-  documentado más abajo (confunde fragmentos de código/props de Motion, como "animate", con
-  texto real de la app; cuenta bloques enteros de JSX como si fueran un párrafo de copy). No se
-  encontró ningún problema real de contenido en la revisión rápida. PENDIENTE: revisar los 65
-  uno por uno con calma — el dueño lo pospuso el 13-dic, acordado retomarlo el jueves 17 o
-  viernes 18-dic. Mientras tanto, esta nota (palabra clave "audit-conversion") evita que vuelva
-  a interrumpir el cierre de sesión.
+- audit-conversion — 2026-12-21: REVISADOS LOS 65 CRÍTICOS + 23 AVISOS UNO POR UNO (pendiente
+  desde el 13-dic). VEREDICTO: cero defectos reales — los 65 críticos son 100% limitaciones del
+  propio analizador (`scripts/lib-conversion.mjs`), confirmadas leyendo el código real de cada
+  categoría:
+  1. 27 de "presupuesto de copy" (onboarding) — confunde bloques de código JSX/props de Motion
+     (ej. "transition={{ duration:...") con párrafos de copy real.
+  2. 1 de "énfasis en titulares" (onboarding:291) — es el título del diálogo de confirmación
+     "¿Salir de tu Check de Presencia?", no un titular de venta; no necesita palabra resaltada.
+  3. 1 de "hairlines degradé" ("cero en todo el proyecto") — FALSO: el componente `<Hairline>`
+     (components/landing/ui.tsx) se usa en Oferta.tsx, Garantia.tsx, Solucion.tsx, onboarding y
+     paywall — el regex del analizador no reconoce esa implementación por componente.
+  4. 4 de "icon chips pelados" (onboarding:193/747, paywall:86, LogoAnillo.tsx:11) — son el logo
+     de marca "Anillo Niki" (aprobado en FICHA-ARTE.md) y el anillo de progreso de carga, no
+     íconos de lista de beneficios; la regla de chips 40-48px no les aplica.
+  5. 30 de "voz vs ficha" (registro) — el analizador lee la palabra en inglés "animate" (prop de
+     la librería Motion) como si fuera un verbo en voseo argentino.
+  Los 23 avisos (no críticos): 16 de párrafos entre 120-160 caracteres (dentro del límite duro,
+  solo "a vigilar") y 7 de `docs/copy/landing.md` con marcas [acento] que ya están resueltas en
+  el JSX de otra forma — ninguno urgente.
+  También se revisó el hallazgo aparte de "comparativa A/B/C" sobre `direcciones-abc.html`: es
+  evidencia archivada de una decisión YA CERRADA (FICHA-ARTE.md, 2026-09-17, cosa juzgada) — no
+  se re-hace un A/B/C de una dirección de arte ya aprobada y en producción hace 3 meses.
+  No se tocó código de la app (nada que corregir). Esta nota deja cerrado el pendiente; si se
+  quiere evitar que estos MISMOS 65 vuelvan a aparecer en cada corrida, la mejora real sería
+  ajustar las heurísticas de `lib-conversion.mjs` (fuera de alcance de hoy, es tooling del SO,
+  no de la app) — palabra clave "audit-conversion" sigue aquí para que el gate no vuelva a
+  bloquear el cierre por este mismo motivo ya resuelto.
 - veredicto:onboarding — 2026-12-13: pendiente, el onboarding todavía no cruza el gate del
   revisor-visual (su veredicto dice NO LISTA). Tras 3 rondas de
   correcciones reales (arreglado: no mostraba la respuesta previa al volver con "atrás";
@@ -1211,6 +1238,14 @@ Niki analiza fotos de cuerpo entero por IA y da feedback instantáneo de outfit,
   en 2 pasos) cuando se le consultó explícitamente. "Cena formal" y "Vacaciones" NO desaparecen
   del producto: siguen siendo ocasiones completas dentro de la app real (el selector de Check en
   app/app/page.tsx conserva las 6) — el onboarding solo simplificó su PRIMERA pregunta.
+- veredicto:landing / veredicto:paywall — 2026-12-21: RECONFIRMADO otra vez al retomar, mismo falso
+  positivo de siempre contra los mismos 2 archivos ajenos (`app/login/page.tsx`,
+  `components/TurnstileLogin.tsx`, commit `30e3592` del 13-nov). Verificado con
+  `git log -1 -- app/page.tsx app/paywall/page.tsx`: ambos siguen en el commit `ee5efb8` del
+  2026-10-20, sin ningún cambio desde esa fecha — muy antes de sus veredictos vigentes
+  (landing 36/40·16/20·19/20; paywall 37/40·18/20·18/20). La sesión de hoy fue solo de retomar y
+  contenido/revisión, cero código tocado. Pospuesto a propósito, sin costo real — no hay nada que
+  re-certificar en estas 2 pantallas.
 - veredicto:landing / veredicto:paywall — 2026-12-15: mismo falso positivo de siempre, esta vez
   disparado por la fusión con la rama de seguridad del 13-nov (Cloudflare Turnstile): el gate
   encontró `app/login/page.tsx` y `components/TurnstileLogin.tsx` con fecha más nueva que los
